@@ -1,0 +1,26 @@
+id	Q	n_fields	action	contains_W	coef_re	coef_im	letters	indices	latex
+lambda2_three_fields_dbi:1	2	3	DBI	false	-128	0	G G R	ijk abi jkab	G_{a b c}\,G_{\alpha \beta a}\,R_{b c \alpha \beta}
+lambda2_three_fields_dbi:2	2	3	DBI	false	-256	0	G G R	abi acj ijbc	G_{\alpha \beta a}\,G_{\alpha \gamma b}\,R_{a b \beta \gamma}
+lambda2_three_fields_dbi:3	2	3	DBI	false	128	0	G G R	abi cdi cdab	G_{\alpha \beta a}\,G_{\gamma \delta a}\,R_{\gamma \delta \alpha \beta}
+lambda2_three_fields_dbi:4	2	3	DBI	false	128	0	G G R	ijk ijl lmkm	G_{a b c}\,G_{a b d}\,R_{d e c e}
+lambda2_three_fields_dbi:5	2	3	DBI	false	-128	0	G G R	abi abj jkik	G_{\alpha \beta a}\,G_{\alpha \beta b}\,R_{b c a c}
+lambda2_three_fields_dbi:6	2	3	DBI	false	256	0	G G R	abi aci cjbj	G_{\alpha \beta a}\,G_{\alpha \gamma a}\,R_{\gamma b \beta b}
+lambda2_three_fields_dbi:7	2	3	DBI	false	-64/3	0	G G R	ijk ijk lmlm	G_{a b c}\,G_{a b c}\,R_{d e d e}
+lambda2_three_fields_dbi:8	2	3	DBI	false	64	0	G G R	abi abi jkjk	G_{\alpha \beta a}\,G_{\alpha \beta a}\,R_{b c b c}
+lambda2_three_fields_dbi:9	2	3	DBI	false	0	-64/3	DF5 G G	ijklmn jkl imn	\nabla_{a}F^{(5)}_{b c d e f}\,G_{b c d}\,G_{a e f}
+lambda2_three_fields_dbi:10	2	3	DBI	false	0	-64/3	DF5 G G	iabjkl jkl abi	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,G_{b c d}\,G_{\alpha \beta a}
+lambda2_three_fields_dbi:11	2	3	DBI	false	0	64	DF5 G G	iabjkl ijk abl	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,G_{a b c}\,G_{\alpha \beta d}
+lambda2_three_fields_dbi:12	2	3	DBI	false	0	64	DF5 G G	iabcdj abj cdi	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,G_{\alpha \beta b}\,G_{\gamma \delta a}
+lambda2_three_fields_dbi:13	2	3	DBI	false	0	64	DG F5 G	iajk ajklm ilm	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{\alpha b c d e}\,G_{a d e}
+lambda2_three_fields_dbi:14	2	3	DBI	false	0	128	DG F5 G	iajk aijlm klm	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{\alpha a b d e}\,G_{c d e}
+lambda2_three_fields_dbi:15	2	3	DBI	false	0	-64	DG F5 G	iajk abcjk bci	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{\alpha \beta \gamma b c}\,G_{\beta \gamma a}
+lambda2_three_fields_dbi:16	2	3	DBI	false	0	-128	DG F5 G	iajk abcij bck	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{\alpha \beta \gamma a b}\,G_{\beta \gamma c}
+lambda2_three_fields_dbi:17	2	3	DBI	false	0	-64/3	DG F5 G	iabc abcjk ijk	\mathcal D_{a}G_{\alpha \beta \gamma}\,F^{(5)}_{\alpha \beta \gamma b c}\,G_{a b c}
+lambda2_three_fields_dbi:18	2	3	DBI	false	0	128	DG F5 G	iabc abdij cdj	\mathcal D_{a}G_{\alpha \beta \gamma}\,F^{(5)}_{\alpha \beta \delta a b}\,G_{\gamma \delta b}
+lambda2_three_fields_dbi:19	2	3	DBI	false	0	-128	DG F5 G	abci bcdij adj	\mathcal D_{\alpha}G_{\beta \gamma a}\,F^{(5)}_{\beta \gamma \delta a b}\,G_{\alpha \delta b}
+lambda2_three_fields_dbi:20	2	3	DBI	false	32/3	0	G G R epsT epsN	ijk abl mncd abcd ijklmn	G_{a b c}\,G_{\alpha \beta d}\,R_{e f \gamma \delta}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,(\varepsilon_N)_{a b c d e f}
+lambda2_three_fields_dbi:21	2	3	DBI	false	256	0	DGb G P	iajk ijk a	\mathcal D_{a}\overline{G}_{\alpha b c}\,G_{a b c}\,\mathcal{P}_{\alpha}
+lambda2_three_fields_dbi:22	2	3	DBI	false	512	0	DGb G P	iabc abi c	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,G_{\alpha \beta a}\,\mathcal{P}_{\gamma}
+lambda2_three_fields_dbi:23	2	3	DBI	false	-256	0	DGb G P	abci bci a	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,G_{\beta \gamma a}\,\mathcal{P}_{\alpha}
+lambda2_three_fields_dbi:24	2	3	DBI	false	0	512	F5 P R	abcij a ijbc	F^{(5)}_{\alpha \beta \gamma a b}\,\mathcal{P}_{\alpha}\,R_{a b \beta \gamma}
+lambda2_three_fields_dbi:25	2	3	DBI	false	-2048	0	DPb P P	ab a b	\mathcal D_{\alpha}\overline{\mathcal{P}}_{\beta}\,\mathcal{P}_{\alpha}\,\mathcal{P}_{\beta}

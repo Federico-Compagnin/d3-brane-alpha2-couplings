@@ -1,0 +1,7 @@
+id	group	n_fields	n_RR	action	coef	m	letters	indices	latex
+dbi_two_fields:1	Two R--R fields	2	2	DBI	512	1	DF1 DF1	ab ab	\nabla_{\alpha}F^{(1)}_{\beta}\,\nabla_{\alpha}F^{(1)}_{\beta}
+dbi_two_fields:2	Two R--R fields	2	2	DBI	32/3	1	DF5 DF5	barstu barstu	\nabla_{\beta}F^{(5)}_{\alpha \mu \nu \rho \sigma}\,\nabla_{\beta}F^{(5)}_{\alpha \mu \nu \rho \sigma}
+dbi_two_fields:3	Two R--R fields	2	2	DBI	-128/3	1	DF5 DF5	riabcd riabcd	\nabla_{\mu}F^{(5)}_{a \alpha \beta \gamma \delta}\,\nabla_{\mu}F^{(5)}_{a \alpha \beta \gamma \delta}
+dbi_two_fields:4	Two R--R fields	2	2	DBI	1024	3	DF3 DF3	aabi cbic	\nabla_{\alpha}F^{(3)}_{\alpha \beta a}\,\nabla_{\gamma}F^{(3)}_{\beta a \gamma}
+dbi_two_fields:5	Two R--R fields	2	2	DBI	-256	3	DF3 DF3	abci abci	\nabla_{\alpha}F^{(3)}_{\beta \gamma a}\,\nabla_{\alpha}F^{(3)}_{\beta \gamma a}
+dbi_two_fields:6	Two R--R fields	2	2	DBI	-256/3	3	DF3 DF3	aijk aijk	\nabla_{\alpha}F^{(3)}_{a b c}\,\nabla_{\alpha}F^{(3)}_{a b c}

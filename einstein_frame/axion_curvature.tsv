@@ -1,0 +1,19 @@
+id	coef	m	letters	indices	latex
+axion_curvature:1	-256	0	C0 epsT R R	 abcd efab efcd	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,R_{\epsilon \zeta \alpha \beta}\,R_{\epsilon \zeta \gamma \delta}
+axion_curvature:2	-256	0	C0 epsT R Om Om	 abcd efab jec jfd	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,R_{\epsilon \zeta \alpha \beta}\,\Omega_{b \epsilon \gamma}\,\Omega_{b \zeta \delta}
+axion_curvature:3	256	0	C0 epsT R Om Om	 abcd efab jed jfc	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,R_{\epsilon \zeta \alpha \beta}\,\Omega_{b \epsilon \delta}\,\Omega_{b \zeta \gamma}
+axion_curvature:4	-256	0	C0 epsT Om Om R	 abcd iea ifb efcd	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{a \epsilon \alpha}\,\Omega_{a \zeta \beta}\,R_{\epsilon \zeta \gamma \delta}
+axion_curvature:5	-256	0	C0 epsT Om Om Om Om	 abcd iea ifb jec jfd	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{a \epsilon \alpha}\,\Omega_{a \zeta \beta}\,\Omega_{b \epsilon \gamma}\,\Omega_{b \zeta \delta}
+axion_curvature:6	256	0	C0 epsT Om Om Om Om	 abcd iea ifb jed jfc	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{a \epsilon \alpha}\,\Omega_{a \zeta \beta}\,\Omega_{b \epsilon \delta}\,\Omega_{b \zeta \gamma}
+axion_curvature:7	256	0	C0 epsT Om Om R	 abcd ieb ifa efcd	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{a \epsilon \beta}\,\Omega_{a \zeta \alpha}\,R_{\epsilon \zeta \gamma \delta}
+axion_curvature:8	256	0	C0 epsT Om Om Om Om	 abcd ieb ifa jec jfd	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{a \epsilon \beta}\,\Omega_{a \zeta \alpha}\,\Omega_{b \epsilon \gamma}\,\Omega_{b \zeta \delta}
+axion_curvature:9	-256	0	C0 epsT Om Om Om Om	 abcd ieb ifa jed jfc	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{a \epsilon \beta}\,\Omega_{a \zeta \alpha}\,\Omega_{b \epsilon \delta}\,\Omega_{b \zeta \gamma}
+axion_curvature:10	256	0	C0 epsT R R	 abcd ijab ijcd	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,R_{a b \alpha \beta}\,R_{a b \gamma \delta}
+axion_curvature:11	256	0	C0 epsT R Om Om	 abcd ijab icf jdf	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,R_{a b \alpha \beta}\,\Omega_{a \gamma \zeta}\,\Omega_{b \delta \zeta}
+axion_curvature:12	-256	0	C0 epsT R Om Om	 abcd ijab jcf idf	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,R_{a b \alpha \beta}\,\Omega_{b \gamma \zeta}\,\Omega_{a \delta \zeta}
+axion_curvature:13	256	0	C0 epsT Om Om R	 abcd iae jbe ijcd	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{a \alpha \epsilon}\,\Omega_{b \beta \epsilon}\,R_{a b \gamma \delta}
+axion_curvature:14	256	0	C0 epsT Om Om Om Om	 abcd iae jbe icf jdf	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{a \alpha \epsilon}\,\Omega_{b \beta \epsilon}\,\Omega_{a \gamma \zeta}\,\Omega_{b \delta \zeta}
+axion_curvature:15	-256	0	C0 epsT Om Om Om Om	 abcd iae jbe jcf idf	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{a \alpha \epsilon}\,\Omega_{b \beta \epsilon}\,\Omega_{b \gamma \zeta}\,\Omega_{a \delta \zeta}
+axion_curvature:16	-256	0	C0 epsT Om Om R	 abcd jae ibe ijcd	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{b \alpha \epsilon}\,\Omega_{a \beta \epsilon}\,R_{a b \gamma \delta}
+axion_curvature:17	-256	0	C0 epsT Om Om Om Om	 abcd jae ibe icf jdf	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{b \alpha \epsilon}\,\Omega_{a \beta \epsilon}\,\Omega_{a \gamma \zeta}\,\Omega_{b \delta \zeta}
+axion_curvature:18	256	0	C0 epsT Om Om Om Om	 abcd jae ibe jcf idf	C_0\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\Omega_{b \alpha \epsilon}\,\Omega_{a \beta \epsilon}\,\Omega_{b \gamma \zeta}\,\Omega_{a \delta \zeta}

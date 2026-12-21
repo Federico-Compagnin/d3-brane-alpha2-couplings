@@ -1,0 +1,5 @@
+id	Q	n_fields	action	contains_W	coef_re	coef_im	letters	indices	latex
+lambda0_two_fields_wz:1	0	2	WZ	false	-512/3	0	DF5 R epsT	iabcdj ejai bcde	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,R_{\epsilon b \alpha a}\,(\varepsilon_T)_{\beta \gamma \delta \epsilon}
+lambda0_two_fields_wz:2	0	2	WZ	false	256	0	DF5 R epsT	abcdij ijbe acde	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,R_{a b \beta \epsilon}\,(\varepsilon_T)_{\alpha \gamma \delta \epsilon}
+lambda0_two_fields_wz:3	0	2	WZ	false	0	-256	DG DGb epsT	iabc daei bcde	\mathcal D_{a}G_{\alpha \beta \gamma}\,\mathcal D_{\delta}\overline{G}_{\alpha \epsilon a}\,(\varepsilon_T)_{\beta \gamma \delta \epsilon}
+lambda0_two_fields_wz:4	0	2	WZ	false	0	64	DG DGb epsN	iajk lamn ijklmn	\mathcal D_{a}G_{\alpha b c}\,\mathcal D_{d}\overline{G}_{\alpha e f}\,(\varepsilon_N)_{a b c d e f}

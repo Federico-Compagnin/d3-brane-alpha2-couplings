@@ -1,0 +1,11 @@
+id	group	n_fields	n_RR	action	coef	m	letters	indices	latex
+nsns_two_fields:1		2	0	DBI	-256	-1	R R	abab cdcd	R_{\alpha \beta \alpha \beta}\,R_{\gamma \delta \gamma \delta}
+nsns_two_fields:2		2	0	DBI	-256	-1	R R	aiai bjbj	R_{\alpha a \alpha a}\,R_{\beta b \beta b}
+nsns_two_fields:3		2	0	DBI	1024	-1	R R	abac bdcd	R_{\alpha \beta \alpha \gamma}\,R_{\beta \delta \gamma \delta}
+nsns_two_fields:4		2	0	DBI	256	-1	R R	aiaj ibjb	R_{\alpha a \alpha b}\,R_{a \beta b \beta}
+nsns_two_fields:5		2	0	DBI	-512	-1	R R	aiaj ikjk	R_{\alpha a \alpha b}\,R_{a c b c}
+nsns_two_fields:6		2	0	DBI	256	-1	R R	ijik jlkl	R_{a b a c}\,R_{b d c d}
+nsns_two_fields:7		2	0	DBI	-512	-1	R R	abij abij	R_{\alpha \beta a b}\,R_{\alpha \beta a b}
+nsns_two_fields:8		2	0	DBI	1024	-1	DH DH	aabi cbic	\nabla_{\alpha}H_{\alpha \beta a}\,\nabla_{\gamma}H_{\beta a \gamma}
+nsns_two_fields:9		2	0	DBI	-256	-1	DH DH	abci abci	\nabla_{\alpha}H_{\beta \gamma a}\,\nabla_{\alpha}H_{\beta \gamma a}
+nsns_two_fields:10		2	0	DBI	-256/3	-1	DH DH	aijk aijk	\nabla_{\alpha}H_{a b c}\,\nabla_{\alpha}H_{a b c}

@@ -1,0 +1,13 @@
+id	Q	n_fields	action	contains_W	coef_re	coef_im	letters	indices	latex
+lambda0_two_fields_dbi:1	0	2	DBI	false	-256	0	R R	ijab ijab	R_{a b \alpha \beta}\,R_{a b \alpha \beta}
+lambda0_two_fields_dbi:2	0	2	DBI	false	256	0	R R	abcd cdab	R_{\alpha \beta \gamma \delta}\,R_{\gamma \delta \alpha \beta}
+lambda0_two_fields_dbi:3	0	2	DBI	false	512	0	R R	ijik kljl	R_{a b a c}\,R_{c d b d}
+lambda0_two_fields_dbi:4	0	2	DBI	false	-512	0	R R	aibi bjaj	R_{\alpha a \beta a}\,R_{\beta b \alpha b}
+lambda0_two_fields_dbi:5	0	2	DBI	false	32/3	0	DF5 DF5	ijklmn jiklmn	\nabla_{a}F^{(5)}_{b c d e f}\,\nabla_{b}F^{(5)}_{a c d e f}
+lambda0_two_fields_dbi:6	0	2	DBI	false	64	0	DF5 DF5	iabjkl jabikl	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,\nabla_{b}F^{(5)}_{\alpha \beta a c d}
+lambda0_two_fields_dbi:7	0	2	DBI	false	-32/3	0	DF5 DF5	iabcdj jabcdi	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,\nabla_{b}F^{(5)}_{\alpha \beta \gamma \delta a}
+lambda0_two_fields_dbi:8	0	2	DBI	false	256	0	DG DGb	iajk jaik	\mathcal D_{a}G_{\alpha b c}\,\mathcal D_{b}\overline{G}_{\alpha a c}
+lambda0_two_fields_dbi:9	0	2	DBI	false	-128	0	DG DGb	iajk iajk	\mathcal D_{a}G_{\alpha b c}\,\mathcal D_{a}\overline{G}_{\alpha b c}
+lambda0_two_fields_dbi:10	0	2	DBI	false	-128/3	0	DG DGb	iabc iabc	\mathcal D_{a}G_{\alpha \beta \gamma}\,\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}
+lambda0_two_fields_dbi:11	0	2	DBI	false	256	0	DG DGb	abci baci	\mathcal D_{\alpha}G_{\beta \gamma a}\,\mathcal D_{\beta}\overline{G}_{\alpha \gamma a}
+lambda0_two_fields_dbi:12	0	2	DBI	false	1024	0	DP DPb	ab ab	\mathcal D_{\alpha}\mathcal{P}_{\beta}\,\mathcal D_{\alpha}\overline{\mathcal{P}}_{\beta}

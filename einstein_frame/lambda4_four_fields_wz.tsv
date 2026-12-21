@@ -1,0 +1,9 @@
+id	Q	n_fields	action	contains_W	coef_re	coef_im	letters	indices	latex
+lambda4_four_fields_wz:1	4	4	WZ	false	0	8	G G G G epsT	ijk ijl abl cdk abcd	G_{a b c}\,G_{a b d}\,G_{\alpha \beta d}\,G_{\gamma \delta c}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}
+lambda4_four_fields_wz:2	4	4	WZ	false	0	-4/3	G G G G epsT	ijk ijk abl cdl abcd	G_{a b c}\,G_{a b c}\,G_{\alpha \beta d}\,G_{\gamma \delta d}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}
+lambda4_four_fields_wz:3	4	4	WZ	false	0	32/3	G G G G epsT	ijk abi cdj cek abde	G_{a b c}\,G_{\alpha \beta a}\,G_{\gamma \delta b}\,G_{\gamma \epsilon c}\,(\varepsilon_T)_{\alpha \beta \delta \epsilon}
+lambda4_four_fields_wz:4	4	4	WZ	false	0	-8	G G G G epsT	abi cdj efj efi abcd	G_{\alpha \beta a}\,G_{\gamma \delta b}\,G_{\epsilon \zeta b}\,G_{\epsilon \zeta a}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}
+lambda4_four_fields_wz:5	4	4	WZ	false	0	4	G G G G epsT	abi cdi efj efj abcd	G_{\alpha \beta a}\,G_{\gamma \delta a}\,G_{\epsilon \zeta b}\,G_{\epsilon \zeta b}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}
+lambda4_four_fields_wz:6	4	4	WZ	false	0	-8/9	G G G G epsN	ijk lmn opq lop ijkmnq	G_{a b c}\,G_{d e f}\,G_{g h i}\,G_{d g h}\,(\varepsilon_N)_{a b c e f i}
+lambda4_four_fields_wz:7	4	4	WZ	false	0	8/3	G G G G epsN	ijk lmn abo abl ijkmno	G_{a b c}\,G_{d e f}\,G_{\alpha \beta g}\,G_{\alpha \beta d}\,(\varepsilon_N)_{a b c e f g}
+lambda4_four_fields_wz:8	4	4	WZ	false	0	32/9	G G G G epsN	ijk abl acm bcn ijklmn	G_{a b c}\,G_{\alpha \beta d}\,G_{\alpha \gamma e}\,G_{\beta \gamma f}\,(\varepsilon_N)_{a b c d e f}

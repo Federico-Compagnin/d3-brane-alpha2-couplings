@@ -1,0 +1,16 @@
+id	Q	n_fields	action	contains_W	coef_re	coef_im	letters	indices	latex
+lambda4_four_fields_dbi:1	4	4	DBI	false	0	-64	F5 G G P	aijkl ijm klm a	F^{(5)}_{\alpha a b c d}\,G_{a b e}\,G_{c d e}\,\mathcal{P}_{\alpha}
+lambda4_four_fields_dbi:2	4	4	DBI	false	0	128	F5 G G P	abcij ijk abk c	F^{(5)}_{\alpha \beta \gamma a b}\,G_{a b c}\,G_{\alpha \beta c}\,\mathcal{P}_{\gamma}
+lambda4_four_fields_dbi:3	4	4	DBI	false	0	256	F5 G G P	abcij adi bdj c	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \delta a}\,G_{\beta \delta b}\,\mathcal{P}_{\gamma}
+lambda4_four_fields_dbi:4	4	4	DBI	false	-4/3	0	G G G G	ijk lmn lmn ijk	G_{a b c}\,G_{d e f}\,G_{d e f}\,G_{a b c}
+lambda4_four_fields_dbi:5	4	4	DBI	false	8	0	G G G G	ijk lmn ilm jkn	G_{a b c}\,G_{d e f}\,G_{a d e}\,G_{b c f}
+lambda4_four_fields_dbi:6	4	4	DBI	false	-16/3	0	G G G G	ijk ilm jln kmn	G_{a b c}\,G_{a d e}\,G_{b d f}\,G_{c e f}
+lambda4_four_fields_dbi:7	4	4	DBI	false	-16	0	G G G G	ijk ijl abl abk	G_{a b c}\,G_{a b d}\,G_{\alpha \beta d}\,G_{\alpha \beta c}
+lambda4_four_fields_dbi:8	4	4	DBI	false	8/3	0	G G G G	ijk ijk abl abl	G_{a b c}\,G_{a b c}\,G_{\alpha \beta d}\,G_{\alpha \beta d}
+lambda4_four_fields_dbi:9	4	4	DBI	false	-64/3	0	G G G G	ijk abi acj bck	G_{a b c}\,G_{\alpha \beta a}\,G_{\alpha \gamma b}\,G_{\beta \gamma c}
+lambda4_four_fields_dbi:10	4	4	DBI	false	4	0	G G G G	abi cdj cdj abi	G_{\alpha \beta a}\,G_{\gamma \delta b}\,G_{\gamma \delta b}\,G_{\alpha \beta a}
+lambda4_four_fields_dbi:11	4	4	DBI	false	8	0	G G G G	abi cdj cdi abj	G_{\alpha \beta a}\,G_{\gamma \delta b}\,G_{\gamma \delta a}\,G_{\alpha \beta b}
+lambda4_four_fields_dbi:12	4	4	DBI	false	-32	0	G G G G	abi cdj acj bdi	G_{\alpha \beta a}\,G_{\gamma \delta b}\,G_{\alpha \gamma b}\,G_{\beta \delta a}
+lambda4_four_fields_dbi:13	4	4	DBI	false	16	0	G G G G	abi cdi acj bdj	G_{\alpha \beta a}\,G_{\gamma \delta a}\,G_{\alpha \gamma b}\,G_{\beta \delta b}
+lambda4_four_fields_dbi:14	4	4	DBI	false	4/3	0	G G G G epsT epsN	ijk lmn abo cdl abcd ijkmno	G_{a b c}\,G_{d e f}\,G_{\alpha \beta g}\,G_{\gamma \delta d}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,(\varepsilon_N)_{a b c e f g}
+lambda4_four_fields_dbi:15	4	4	DBI	false	16/9	0	G G G G epsT epsN	ijk abl cdm cen abde ijklmn	G_{a b c}\,G_{\alpha \beta d}\,G_{\gamma \delta e}\,G_{\gamma \epsilon f}\,(\varepsilon_T)_{\alpha \beta \delta \epsilon}\,(\varepsilon_N)_{a b c d e f}

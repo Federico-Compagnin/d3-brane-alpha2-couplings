@@ -1,0 +1,214 @@
+# The D3-brane couplings at order (α′)²
+
+This repository contains the couplings of the D3-brane action at order (α′)², through four fields, and the disk
+amplitudes of three and four closed strings computed for
+
+> F. Compagnin and A. Schachner, *Complete D3-brane actions at order (α′)²*, arXiv:TBA.
+
+The couplings are given in two frames:
+
+- **string frame** (`string_frame/`): the disk-level action, organised by the number of NS-NS and R-R fields as in
+  the paper;
+- **Einstein frame** (`einstein_frame/`): the same disk action organised by U(1)_R charge into the classes Λ_Q, the
+  form that enters the proposed modular completion.
+
+They are two representatives of the same disk action. The two frames give the same amplitudes, but individual
+contractions do not correspond one to one.
+
+```
+string_frame/action.json         string-frame couplings (reference file)
+string_frame/<sector>.tsv|.tex   the same, one table per sector
+einstein_frame/lambda.json       Einstein-frame classes Lambda_Q and the axion-curvature block (reference file)
+einstein_frame/<class>.tsv|.tex  the same, one table per class
+amplitudes/                      disk amplitudes of three and four closed strings (see amplitudes/README.md)
+scripts/load.py                  loader (standard library only)
+scripts/make_tables.py           regenerates the .tsv and .tex files from the JSON files
+scripts/check_amplitudes.py      verifies the amplitude files against their hashes (NumPy)
+```
+
+Every coefficient is an exact rational number. The JSON files are the reference; the TSV and LaTeX tables are
+generated from them.
+
+## Quick start
+
+```python
+from scripts.load import string_frame, einstein_frame
+
+S   = string_frame()             # all string-frame terms; 'coef' is a Fraction
+wz4 = string_frame("wz_4")       # one sector
+L2  = einstein_frame(Q=2)        # the class Lambda_2; 'coef' is a pair (Re, Im) of Fractions
+```
+
+Run from the repository root. `python3 scripts/load.py` prints the number of terms per sector and class.
+
+## How to read a term
+
+Every term is a single contraction with an exact coefficient. A string-frame term looks like this:
+
+```json
+{"id": "wz_two_fields:2", "sector": "wz_2", "group": "One R--R field and one NS--NS field",
+ "n_fields": 2, "n_RR": 1, "action": "WZ", "coef": "256/3", "m": 0,
+ "letters": ["epsT", "DF5", "DDphi"], "indices": ["abcd", "jiabcd", "ij"]}
+```
+
+It stands for
+
+```
+(256/3) e^{0·φ} (ε_T)_{αβγδ} ∇_b F_{aαβγδ} ∇_a ∇_b φ ,
+```
+
+which is also given in the `latex` column of the tables.
+
+- **Indices.** In `indices`, the characters `a`–`h` are tangent indices (α, β, …, θ in the LaTeX), `i`–`q` are
+  normal indices (a, b, …, i), and `r`–`z` run over all ten directions (μ, ν, …). Repeated indices are contracted
+  in an orthonormal frame adapted to the brane. The axion `C0` has an empty index string.
+- **Derivatives.** A letter `D…DX` with k leading `D`s is the k-th covariant derivative of X. Its first k indices are
+  the derivative indices, the outermost derivative first. Bulk fields are differentiated with the Levi-Civita
+  connection of the ambient metric. The worldvolume fields (`F`, `Om`, and `Gw` in Einstein frame) are differentiated
+  with the connection of the induced metric, ∇̂, on tangent indices and with the normal connection on normal indices.
+- **Volume forms.** `epsT`, `epsN` are the volume forms of the worldvolume and of the normal space, normalised by
+  sqrt(-γ) ε_T^{0123} = ε_N^{456789} = +1 for the orientation in which the leading WZ term is +T_D3 ∫ P[C_4].
+- **Five-form.** F_5 = ⋆F_5 with (⋆F)_{M_1…M_5} = (1/5!) ε_{M_1…M_5}^{N_1…N_5} F_{N_1…N_5} and ε_{0…9} = +1.
+  Couplings with three-form flux are sensitive to this sign.
+- **Second fundamental form.** `Om` is Ω_{aαβ}, with the normal index first.
+
+## String frame
+
+The action is
+
+```
+S_D3 = -T_D3 ∫ d⁴σ e^{-φ} sqrt(-det(γ + 𝓕)) + T_D3 ∫ ( P[C_4] - P[C_2] ∧ 𝓕 + ½ C_0 𝓕 ∧ 𝓕 )
+       - T_D3 𝒩 ∫ d⁴σ sqrt(-γ) Σ_j c_j e^{m_j φ} O_j ,          𝒩 = -π² (α′)² / 24576 ,
+```
+
+with γ = P[g] the induced string-frame metric, 𝓕 = P[B] + 2πα′ dA, and
+
+```
+F_1 = dC_0 ,   F_3 = dC_2 - C_0 H ,   F_5 = dC_4 - C_2 ∧ H = ⋆F_5 ,   H = dB .
+```
+
+Each term gives c_j (`coef`), the operator O_j (`letters`, `indices`) and the power m_j (`m`).
+
+- **The power of the dilaton.** m_j is the full exponent of the factor e^{m_j φ} of the term. No further factor of
+  e^{-φ} multiplies the correction. Use the terms as given: the factors e^{m_j φ} and the explicit couplings of φ
+  belong together, and the disk dependence on the dilaton is that of the action as a whole, not necessarily of each
+  term.
+- **Letters.** `R` Riemann tensor of the string-frame metric, `H`, `F1`, `F3`, `F5` the field strengths above, `phi`
+  the dilaton, `C0` the axion, `F` the worldvolume field strength 𝓕, `Om`, `epsT`, `epsN` as above.
+- **Couplings with more fields.** The tables list only couplings that are not generated by others. Expanding a
+  coupling with fewer fields in the fluctuations (the induced metric, the projectors on the brane, the measure, the
+  field strengths and the factor e^{m_j φ}) generates part of the couplings with more fields. These are not listed
+  again, so a four-field amplitude receives contributions from the two- and three-field terms as well.
+
+The files follow the blocks Δ_n^{(N_NSNS, N_RR)} of the paper: n fields, N_NSNS of them NS-NS (worldvolume fields
+included) and N_RR of them R-R.
+
+| file | couplings | block of the paper | terms |
+|---|---|---|---:|
+| `nsns_two_fields` | NS-NS, two fields | Δ_2^{(2,0)} | 10 |
+| `nsns_three_fields` | NS-NS, three fields | Δ_3^{(3,0)} | 54 |
+| `nsns_four_fields` | NS-NS, four fields | Δ_4^{(4,0)} | 260 |
+| `dbi_two_fields` | two R-R fields | Δ_2^{(0,2)} | 6 |
+| `wz_two_fields` | one R-R and one NS-NS field | Δ_2^{(1,1)} | 6 |
+| `dbi_three_fields` | three fields, two R-R fields | Δ_3^{(1,2)} | 202 |
+| `wz_three_fields` | three fields, one or three R-R fields | Δ_3^{(2,1)}, Δ_3^{(0,3)} | 307 |
+| `wz_axion_curvature` | C_0 times the Pontryagin densities of the tangent and normal bundles | | 18 |
+| `dbi_four_fields` | four fields, two or four R-R fields | Δ_4^{(2,2)}, Δ_4^{(0,4)} | 1218 |
+| `wz_four_fields` | four fields, one or three R-R fields | Δ_4^{(3,1)}, Δ_4^{(1,3)} | 1349 |
+| `nsns_four_fields_accompanying` | four fields without R-R fields, determined with the R-R couplings | Δ_4^{(4,0)} | 171 |
+| **total** | | | **3601** |
+
+The first three files make up the NS-NS action e^{-φ}(Δ_2^{(2,0)} + Δ_3^{(3,0)} + Δ_4^{(4,0)}), which is fixed by
+T-duality. The 171 couplings of `nsns_four_fields_accompanying` contain no R-R field, but they were determined
+together with the R-R couplings. Most of them contain the worldvolume field strength, which an external C_2 sources
+through the leading WZ coupling −P[C_2]∧𝓕. They are part of the action like all the others. The column `group`
+records the external states (four fields) or the role of a coupling (two and three fields) under which it appears in
+the paper. The column `action` is DBI or WZ according to the parity of the number of R-R fields.
+
+## Einstein frame
+
+With γ_E = P[g^{(E)}], g^{(E)} = e^{-φ/2} g, and τ = C_0 + i e^{-φ}, the disk action is
+
+```
+S_D3 = -T_D3 ∫ d⁴σ sqrt(-det(γ_E + e^{-φ/2} 𝓕)) + T_D3 ∫ ( P[C_4] - P[C_2] ∧ 𝓕 + ½ C_0 𝓕 ∧ 𝓕 )
+       + 8192 π² T_D3 𝒩 ∫ C_0 [ p_1(T) - p_1(N) ]
+       - T_D3 𝒩 ∫ d⁴σ sqrt(-γ_E) τ_2 [ Λ_0 + ( Λ_2 + Λ_4 + c.c. ) ] ,
+```
+
+and the proposed modular completion of its corrections is
+
+```
+S^{(α′)²} = -T_D3 𝒩′ ∫ d⁴σ sqrt(-γ_E) [ 𝓔_0 Λ_0 + ( 𝓔_1 Λ_2 + ½ 𝓔_2 Λ_4 + c.c. ) ] + S_{C_0R²} ,     𝒩′ = 6𝒩/π = -π (α′)² / 4096 .
+```
+
+Here 𝓔_w are the modular functions of the companion paper, with 𝓔_0|disk = 𝓔_1|disk = π τ_2 / 6 and
+𝓔_2|disk = π τ_2 / 3. The completion is proposed with two exceptions: the couplings of four worldvolume gauge fields,
+whose modular dependence is left open in the paper, and the finite terms of annulus order, which are not included.
+
+**Letters.** All tensors are those of the Einstein-frame metric.
+
+| letter | field | U(1)_R charge |
+|---|---|---:|
+| `R` | Riemann tensor | 0 |
+| `Om` | second fundamental form | 0 |
+| `F5` | five-form | 0 |
+| `G` | G = (dC_2 − τ H)/sqrt(τ_2) = e^{φ/2} F_3 − i e^{−φ/2} H | 1 |
+| `P` | 𝒫 = i dτ / (2 τ_2) | 2 |
+| `Gw` | 𝒲 = (⋆𝓕 − τ 𝓕)/sqrt(τ_2) = e^{−φ/2} (⋆𝓕 − i 𝓕) + O(𝓕³) | 1 |
+| `Gb`, `Pb`, `Gwb` | complex conjugates | −1, −2, −1 |
+| `epsT`, `epsN` | volume forms | 0 |
+
+Derivatives of the charged fields are U(1)_R-covariant, 𝒟X = ∇X + (i q/2) e^φ F_1 X for X of charge q.
+
+**Coefficients and conjugates.** Each Einstein-frame term has a complex coefficient c = `coef_re` + i `coef_im` and a
+monomial M, and stands for c M + c̄ M̄ in the action, counted once. Λ_0 is real and already contains the conjugates.
+For Λ_2 and Λ_4 the conjugates are supplied by the "+ c.c.": take Λ_Q as the sum of the c M of class Q, multiply by
+its modular function, and then add the complex conjugate. The column `Q` gives the charge, and `contains_W` marks the
+terms with worldvolume fields.
+
+| file | class | terms |
+|---|---|---:|
+| `lambda0_two_fields_dbi` | Λ_0, two fields, DBI | 12 |
+| `lambda0_two_fields_wz` | Λ_0, two fields, WZ | 4 |
+| `lambda0_three_fields_dbi` | Λ_0, three fields, DBI | 91 |
+| `lambda0_three_fields_wz` | Λ_0, three fields, WZ | 39 |
+| `lambda2_three_fields_dbi` | Λ_2, three fields, DBI | 25 |
+| `lambda2_three_fields_wz` | Λ_2, three fields, WZ | 16 |
+| `lambda0_four_fields_dbi` | Λ_0, four fields, DBI | 620 |
+| `lambda0_four_fields_wz` | Λ_0, four fields, WZ | 94 |
+| `lambda2_four_fields_dbi` | Λ_2, four fields, DBI | 368 |
+| `lambda2_four_fields_wz` | Λ_2, four fields, WZ | 87 |
+| `lambda4_four_fields_dbi` | Λ_4, four fields, DBI | 15 |
+| `lambda4_four_fields_wz` | Λ_4, four fields, WZ | 8 |
+| `axion_curvature` | the C_0 R² block | 18 |
+
+DBI and WZ classes are even and odd under reversal of the orientation of the brane. The split refers to each class as
+a whole. A single real product obtained by expanding an entry with 𝒲 need not have the parity of its file.
+
+**The axion-curvature block.** The coupling of the undifferentiated axion to the Pontryagin densities of the tangent
+and normal bundles is not part of any Λ_Q. It is given in `einstein_frame/axion_curvature` with the same components
+as `string_frame/wz_axion_curvature`; the Pontryagin forms do not change under the Weyl rescaling. Its proposed
+completion beyond tree level is
+
+```
+S_{C_0R²} = 512 T_D3 𝒩′ ∫ d⁴σ sqrt(-γ_E) arg η(τ) ε_T^{αβγδ} [ (R_T)_{αβεζ} (R_T)_{γδ}^{εζ} - (R_N)_{αβab} (R_N)_{γδ}^{ab} ] .
+```
+
+## Disk amplitudes
+
+`amplitudes/` contains the connected disk amplitudes of three and four closed strings at order (α′)² computed for
+the paper, on explicit external states. Files are named by their external fields, for example
+`amplitudes/3_fields/C2C2phi.npz` or `amplitudes/4_fields/C0hBB.npz`. Each holds the momenta and polarisations of
+every set of external states and the value of the amplitude. `amplitudes/index.csv` lists every record with its
+channel and role. `amplitudes/README.md` gives the format and the conventions for the states and the normalisation.
+
+## Field basis
+
+The couplings are one representative of the action. They are fixed only up to field redefinitions and total
+derivatives: in another field basis individual coefficients change while the amplitudes do not. The power of the
+dilaton of a four-field coupling affects only five-point amplitudes and is not fixed at this order.
+
+## Citation and licence
+
+Please cite the paper above (see `CITATION.cff`). The data are released under the Creative Commons Attribution 4.0
+International licence (`LICENSE`).

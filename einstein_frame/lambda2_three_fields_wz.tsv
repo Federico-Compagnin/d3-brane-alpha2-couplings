@@ -1,0 +1,17 @@
+id	Q	n_fields	action	contains_W	coef_re	coef_im	letters	indices	latex
+lambda2_three_fields_wz:1	2	3	WZ	false	0	64	G G R epsT	ijk abi jkcd abcd	G_{a b c}\,G_{\alpha \beta a}\,R_{b c \gamma \delta}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}
+lambda2_three_fields_wz:2	2	3	WZ	false	0	256	G G R epsT	abi cdj ejci abde	G_{\alpha \beta a}\,G_{\gamma \delta b}\,R_{\epsilon b \gamma a}\,(\varepsilon_T)_{\alpha \beta \delta \epsilon}
+lambda2_three_fields_wz:3	2	3	WZ	false	0	-64	G G R epsT	abi cdi efcd abef	G_{\alpha \beta a}\,G_{\gamma \delta a}\,R_{\epsilon \zeta \gamma \delta}\,(\varepsilon_T)_{\alpha \beta \epsilon \zeta}
+lambda2_three_fields_wz:4	2	3	WZ	false	0	-64/3	G G R epsN	ijk lmn oplm ijknop	G_{a b c}\,G_{d e f}\,R_{g h d e}\,(\varepsilon_N)_{a b c f g h}
+lambda2_three_fields_wz:5	2	3	WZ	false	0	64/3	G G R epsN	ijk abl mnab ijklmn	G_{a b c}\,G_{\alpha \beta d}\,R_{e f \alpha \beta}\,(\varepsilon_N)_{a b c d e f}
+lambda2_three_fields_wz:6	2	3	WZ	false	-32/3	0	DF5 G G epsT	iabjkl jkl cdi abcd	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,G_{b c d}\,G_{\gamma \delta a}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}
+lambda2_three_fields_wz:7	2	3	WZ	false	32	0	DF5 G G epsT	iabjkl ijk cdl abcd	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,G_{a b c}\,G_{\gamma \delta d}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}
+lambda2_three_fields_wz:8	2	3	WZ	false	-16/3	0	DF5 G G epsT	iabcdj jkl ikl abcd	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,G_{b c d}\,G_{a c d}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}
+lambda2_three_fields_wz:9	2	3	WZ	false	16/3	0	DF5 G G epsT	iabcdj efj efi abcd	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,G_{\epsilon \zeta b}\,G_{\epsilon \zeta a}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}
+lambda2_three_fields_wz:10	2	3	WZ	false	64	0	DF5 G G epsT	abcdij ijk bek acde	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,G_{a b c}\,G_{\beta \epsilon c}\,(\varepsilon_T)_{\alpha \gamma \delta \epsilon}
+lambda2_three_fields_wz:11	2	3	WZ	false	128	0	DF5 G G epsT	abcdij efi bej acdf	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,G_{\epsilon \zeta a}\,G_{\beta \epsilon b}\,(\varepsilon_T)_{\alpha \gamma \delta \zeta}
+lambda2_three_fields_wz:12	2	3	WZ	false	0	512	DG Gb P epsT	abci bdi e acde	\mathcal D_{\alpha}G_{\beta \gamma a}\,\overline{G}_{\beta \delta a}\,\mathcal{P}_{\epsilon}\,(\varepsilon_T)_{\alpha \gamma \delta \epsilon}
+lambda2_three_fields_wz:13	2	3	WZ	false	0	-256/3	DGb G P epsT	iabc dei d abce	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,G_{\delta \epsilon a}\,\mathcal{P}_{\delta}\,(\varepsilon_T)_{\alpha \beta \gamma \epsilon}
+lambda2_three_fields_wz:14	2	3	WZ	false	0	256	DGb G P epsT	abci dei b acde	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,G_{\delta \epsilon a}\,\mathcal{P}_{\beta}\,(\varepsilon_T)_{\alpha \gamma \delta \epsilon}
+lambda2_three_fields_wz:15	2	3	WZ	false	0	128/3	DGb G P epsN	iajk lmn a ijklmn	\mathcal D_{a}\overline{G}_{\alpha b c}\,G_{d e f}\,\mathcal{P}_{\alpha}\,(\varepsilon_N)_{a b c d e f}
+lambda2_three_fields_wz:16	2	3	WZ	false	0	128/3	DF5 F5 P epsT	iabjkl cijkl d abcd	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,F^{(5)}_{\gamma a b c d}\,\mathcal{P}_{\delta}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}

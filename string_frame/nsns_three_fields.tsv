@@ -1,0 +1,55 @@
+id	group	n_fields	n_RR	action	coef	m	letters	indices	latex
+nsns_three_fields:1	Bulk fields only	3	0	DBI	-256/3	-1	DDphi H H	aa bcd bcd	\nabla_{\alpha}\nabla_{\alpha}\phi\,H_{\beta \gamma \delta}\,H_{\beta \gamma \delta}
+nsns_three_fields:2	Bulk fields only	3	0	DBI	-512	-1	DDphi H H	aa bci bci	\nabla_{\alpha}\nabla_{\alpha}\phi\,H_{\beta \gamma a}\,H_{\beta \gamma a}
+nsns_three_fields:3	Bulk fields only	3	0	DBI	-256	-1	DDphi H H	aa bij bij	\nabla_{\alpha}\nabla_{\alpha}\phi\,H_{\beta a b}\,H_{\beta a b}
+nsns_three_fields:4	Bulk fields only	3	0	DBI	-512	-1	DDphi H H	ab aci bci	\nabla_{\alpha}\nabla_{\beta}\phi\,H_{\alpha \gamma a}\,H_{\beta \gamma a}
+nsns_three_fields:5	Bulk fields only	3	0	DBI	1024	-1	DDphi H H	ai abj ibj	\nabla_{\alpha}\nabla_{a}\phi\,H_{\alpha \beta b}\,H_{a \beta b}
+nsns_three_fields:6	Bulk fields only	3	0	DBI	-512	-1	DDphi H H	ij iab jab	\nabla_{a}\nabla_{b}\phi\,H_{a \alpha \beta}\,H_{b \alpha \beta}
+nsns_three_fields:7	Bulk fields only	3	0	DBI	512	-1	DDphi H H	ij iak jak	\nabla_{a}\nabla_{b}\phi\,H_{a \alpha c}\,H_{b \alpha c}
+nsns_three_fields:8	Bulk fields only	3	0	DBI	512	-1	DDphi H H	ij ikl jkl	\nabla_{a}\nabla_{b}\phi\,H_{a c d}\,H_{b c d}
+nsns_three_fields:9	Bulk fields only	3	0	DBI	1536	-1	Dphi Dphi DDphi	a a bb	\nabla_{\alpha}\phi\,\nabla_{\alpha}\phi\,\nabla_{\beta}\nabla_{\beta}\phi
+nsns_three_fields:10	Bulk fields only	3	0	DBI	1024	-1	Dphi Dphi DDphi	i i aa	\nabla_{a}\phi\,\nabla_{a}\phi\,\nabla_{\alpha}\nabla_{\alpha}\phi
+nsns_three_fields:11	Bulk fields only	3	0	DBI	1024	-1	Dphi Dphi R	a a bcbc	\nabla_{\alpha}\phi\,\nabla_{\alpha}\phi\,R_{\beta \gamma \beta \gamma}
+nsns_three_fields:12	Bulk fields only	3	0	DBI	-1024	-1	Dphi Dphi R	a b acbc	\nabla_{\alpha}\phi\,\nabla_{\beta}\phi\,R_{\alpha \gamma \beta \gamma}
+nsns_three_fields:13	Bulk fields only	3	0	DBI	1024	-1	Dphi Dphi R	i i abab	\nabla_{a}\phi\,\nabla_{a}\phi\,R_{\alpha \beta \alpha \beta}
+nsns_three_fields:14	Bulk fields only	3	0	DBI	-2048	-1	Dphi H DH	a abi cbic	\nabla_{\alpha}\phi\,H_{\alpha \beta a}\,\nabla_{\gamma}H_{\beta a \gamma}
+nsns_three_fields:15	Bulk fields only	3	0	DBI	2048	-1	Dphi H DH	i abj aibj	\nabla_{a}\phi\,H_{\alpha \beta b}\,\nabla_{\alpha}H_{a \beta b}
+nsns_three_fields:16	Bulk fields only	3	0	DBI	-896/3	-1	R H H	abab cde cde	R_{\alpha \beta \alpha \beta}\,H_{\gamma \delta \epsilon}\,H_{\gamma \delta \epsilon}
+nsns_three_fields:17	Bulk fields only	3	0	DBI	-256	-1	R H H	abab cdi cdi	R_{\alpha \beta \alpha \beta}\,H_{\gamma \delta a}\,H_{\gamma \delta a}
+nsns_three_fields:18	Bulk fields only	3	0	DBI	-128	-1	R H H	abab cij cij	R_{\alpha \beta \alpha \beta}\,H_{\gamma a b}\,H_{\gamma a b}
+nsns_three_fields:19	Bulk fields only	3	0	DBI	-512	-1	R H H	abac bdi cdi	R_{\alpha \beta \alpha \gamma}\,H_{\beta \delta a}\,H_{\gamma \delta a}
+nsns_three_fields:20	Bulk fields only	3	0	DBI	-1024	-1	R H H	abai bcj icj	R_{\alpha \beta \alpha a}\,H_{\beta \gamma b}\,H_{a \gamma b}
+nsns_three_fields:21	Bulk fields only	3	0	DBI	1024	-1	R H H	abci abj cij	R_{\alpha \beta \gamma a}\,H_{\alpha \beta b}\,H_{\gamma a b}
+nsns_three_fields:22	Bulk fields only	3	0	DBI	512	-1	R H H	abij abk ijk	R_{\alpha \beta a b}\,H_{\alpha \beta c}\,H_{a b c}
+nsns_three_fields:23	Bulk fields only	3	0	DBI	1024	-1	R H H	abij aic bjc	R_{\alpha \beta a b}\,H_{\alpha a \gamma}\,H_{\beta b \gamma}
+nsns_three_fields:24	Bulk fields only	3	0	DBI	-512	-1	R H H	aiaj ibc jbc	R_{\alpha a \alpha b}\,H_{a \beta \gamma}\,H_{b \beta \gamma}
+nsns_three_fields:25	Bulk fields only	3	0	DBI	512	-1	R H H	aiaj ibk jbk	R_{\alpha a \alpha b}\,H_{a \beta c}\,H_{b \beta c}
+nsns_three_fields:26	Bulk fields only	3	0	DBI	512	-1	R H H	aiaj ikl jkl	R_{\alpha a \alpha b}\,H_{a c d}\,H_{b c d}
+nsns_three_fields:27	Worldvolume field strength $\mathcal F$	3	0	DBI	2048	-1	DF H R	abc abd cede	\widehat\nabla_{\alpha}\mathcal F_{\beta \gamma}\,H_{\alpha \beta \delta}\,R_{\gamma \epsilon \delta \epsilon}
+nsns_three_fields:28	Worldvolume field strength $\mathcal F$	3	0	DBI	1024	-1	F DDphi DH	ab cc dabd	\mathcal F_{\alpha \beta}\,\nabla_{\gamma}\nabla_{\gamma}\phi\,\nabla_{\delta}H_{\alpha \beta \delta}
+nsns_three_fields:29	Worldvolume field strength $\mathcal F$	3	0	DBI	-1024	-1	F DDphi DH	ab ij iabj	\mathcal F_{\alpha \beta}\,\nabla_{a}\nabla_{b}\phi\,\nabla_{a}H_{\alpha \beta b}
+nsns_three_fields:30	Worldvolume field strength $\mathcal F$	3	0	DBI	-512	-1	F H DR	ab abc cdede	\mathcal F_{\alpha \beta}\,H_{\alpha \beta \gamma}\,\nabla_{\gamma}R_{\delta \epsilon \delta \epsilon}
+nsns_three_fields:31	Worldvolume field strength $\mathcal F$	3	0	DBI	-2048	-1	F H DR	ab acd cbede	\mathcal F_{\alpha \beta}\,H_{\alpha \gamma \delta}\,\nabla_{\gamma}R_{\beta \epsilon \delta \epsilon}
+nsns_three_fields:32	Worldvolume field strength $\mathcal F$	3	0	DBI	2048	-1	F H DR	ab aij ibcjc	\mathcal F_{\alpha \beta}\,H_{\alpha a b}\,\nabla_{a}R_{\beta \gamma b \gamma}
+nsns_three_fields:33	Worldvolume field strength $\mathcal F$	3	0	DBI	-2048	-1	F R DH	ab abci dcid	\mathcal F_{\alpha \beta}\,R_{\alpha \beta \gamma a}\,\nabla_{\delta}H_{\gamma a \delta}
+nsns_three_fields:34	Worldvolume field strength $\mathcal F$	3	0	DBI	-1024	-1	F R DH	ab cicj iabj	\mathcal F_{\alpha \beta}\,R_{\gamma a \gamma b}\,\nabla_{a}H_{\alpha \beta b}
+nsns_three_fields:35	Second fundamental form	3	0	DBI	512	-1	Om H DH	iab acd bicd	\Omega_{a \alpha \beta}\,H_{\alpha \gamma \delta}\,\nabla_{\beta}H_{a \gamma \delta}
+nsns_three_fields:36	Second fundamental form	3	0	DBI	1024	-1	Om H DH	iab acj bicj	\Omega_{a \alpha \beta}\,H_{\alpha \gamma b}\,\nabla_{\beta}H_{a \gamma b}
+nsns_three_fields:37	Second fundamental form	3	0	DBI	-2048	-1	Om H DH	iab acj cibj	\Omega_{a \alpha \beta}\,H_{\alpha \gamma b}\,\nabla_{\gamma}H_{a \beta b}
+nsns_three_fields:38	Second fundamental form	3	0	DBI	512	-1	Om H DH	iab ajk bijk	\Omega_{a \alpha \beta}\,H_{\alpha b c}\,\nabla_{\beta}H_{a b c}
+nsns_three_fields:39	Worldvolume field strength $\mathcal F$	3	0	DBI	512	-1	DF DF DDphi	abc abc dd	\widehat\nabla_{\alpha}\mathcal F_{\beta \gamma}\,\widehat\nabla_{\alpha}\mathcal F_{\beta \gamma}\,\nabla_{\delta}\nabla_{\delta}\phi
+nsns_three_fields:40	Worldvolume field strength $\mathcal F$	3	0	DBI	512	-1	DF DF R	abc abc dede	\widehat\nabla_{\alpha}\mathcal F_{\beta \gamma}\,\widehat\nabla_{\alpha}\mathcal F_{\beta \gamma}\,R_{\delta \epsilon \delta \epsilon}
+nsns_three_fields:41	Worldvolume field strength $\mathcal F$	3	0	DBI	-2048	-1	DF DF R	abc abd cede	\widehat\nabla_{\alpha}\mathcal F_{\beta \gamma}\,\widehat\nabla_{\alpha}\mathcal F_{\beta \delta}\,R_{\gamma \epsilon \delta \epsilon}
+nsns_three_fields:42	Second fundamental form and $\mathcal F$	3	0	DBI	-4096	-1	F Om DDH	ab iac cdbid	\mathcal F_{\alpha \beta}\,\Omega_{a \alpha \gamma}\,\nabla_{\gamma}\nabla_{\delta}H_{\beta a \delta}
+nsns_three_fields:43	Second fundamental form and $\mathcal F$	3	0	DBI	2048	-1	F Om DDH	ab iac ddbic	\mathcal F_{\alpha \beta}\,\Omega_{a \alpha \gamma}\,\nabla_{\delta}\nabla_{\delta}H_{\beta a \gamma}
+nsns_three_fields:44	Second fundamental form	3	0	DBI	1024	-1	Om Om DDphi	iab iab cc	\Omega_{a \alpha \beta}\,\Omega_{a \alpha \beta}\,\nabla_{\gamma}\nabla_{\gamma}\phi
+nsns_three_fields:45	Second fundamental form	3	0	DBI	2048	-1	Om Om DDphi	iab jab ij	\Omega_{a \alpha \beta}\,\Omega_{b \alpha \beta}\,\nabla_{a}\nabla_{b}\phi
+nsns_three_fields:46	Second fundamental form	3	0	DBI	-2048	-1	Om Om R	iaa ibc bdcd	\Omega_{a \alpha \alpha}\,\Omega_{a \beta \gamma}\,R_{\beta \delta \gamma \delta}
+nsns_three_fields:47	Second fundamental form	3	0	DBI	2048	-1	Om Om R	iab iac bdcd	\Omega_{a \alpha \beta}\,\Omega_{a \alpha \gamma}\,R_{\beta \delta \gamma \delta}
+nsns_three_fields:48	Second fundamental form	3	0	DBI	2048	-1	Om Om R	iab icd acbd	\Omega_{a \alpha \beta}\,\Omega_{a \gamma \delta}\,R_{\alpha \gamma \beta \delta}
+nsns_three_fields:49	Second fundamental form	3	0	DBI	2048	-1	Om Om R	iab jab icjc	\Omega_{a \alpha \beta}\,\Omega_{b \alpha \beta}\,R_{a \gamma b \gamma}
+nsns_three_fields:50	Second fundamental form	3	0	DBI	-2048	-1	Om Om R	iab jac ibjc	\Omega_{a \alpha \beta}\,\Omega_{b \alpha \gamma}\,R_{a \beta b \gamma}
+nsns_three_fields:51	Second fundamental form	3	0	DBI	-2048	-1	Om Om R	iab jac icbj	\Omega_{a \alpha \beta}\,\Omega_{b \alpha \gamma}\,R_{a \gamma \beta b}
+nsns_three_fields:52	Bulk fields only	2	0	DBI	512	-1	R R	abab cdcd	R_{\alpha \beta \alpha \beta}\,R_{\gamma \delta \gamma \delta}
+nsns_three_fields:53	Bulk fields only	2	0	DBI	-2048	-1	R R	abac bdcd	R_{\alpha \beta \alpha \gamma}\,R_{\beta \delta \gamma \delta}
+nsns_three_fields:54	Bulk fields only	2	0	DBI	512	-1	R R	abcd abcd	R_{\alpha \beta \gamma \delta}\,R_{\alpha \beta \gamma \delta}

@@ -1,0 +1,7 @@
+id	group	n_fields	n_RR	action	coef	m	letters	indices	latex
+wz_two_fields:1	One R--R field and one NS--NS field	2	1	WZ	256/3	0	epsT DF5 R	abcd jiabcd eiej	(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\nabla_{b}F^{(5)}_{a \alpha \beta \gamma \delta}\,R_{\epsilon a \epsilon b}
+wz_two_fields:2	One R--R field and one NS--NS field	2	1	WZ	256/3	0	epsT DF5 DDphi	abcd jiabcd ij	(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\nabla_{b}F^{(5)}_{a \alpha \beta \gamma \delta}\,\nabla_{a}\nabla_{b}\phi
+wz_two_fields:3	One R--R field and one NS--NS field	2	1	WZ	512/3	0	epsT DF5 R	abcd eijbcd aeij	(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\nabla_{\epsilon}F^{(5)}_{a b \beta \gamma \delta}\,R_{\alpha \epsilon a b}
+wz_two_fields:4	One R--R field and one NS--NS field	2	1	WZ	-512/3	0	epsT DF3 DH	abcd ibcd eaie	(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\nabla_{a}F^{(3)}_{\beta \gamma \delta}\,\nabla_{\epsilon}H_{\alpha a \epsilon}
+wz_two_fields:5	One R--R field and one NS--NS field	2	1	WZ	-256	0	epsT DF3 DH	abcd eicd iabe	(\varepsilon_T)_{\alpha \beta \gamma \delta}\,\nabla_{\epsilon}F^{(3)}_{a \gamma \delta}\,\nabla_{a}H_{\alpha \beta \epsilon}
+wz_two_fields:6	One R--R field and one NS--NS field	2	1	WZ	256/3	0	epsN DF3 DH	ijklmn elmn ijke	(\varepsilon_N)_{a b c d e f}\,\nabla_{\epsilon}F^{(3)}_{d e f}\,\nabla_{a}H_{b c \epsilon}

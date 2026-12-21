@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these couplings or amplitudes, please cite the paper."
+title: "The D3-brane couplings at order (alpha')^2"
+version: "1.0"
+authors:
+  - family-names: Compagnin
+    given-names: Federico
+  - family-names: Schachner
+    given-names: Andreas
+license: CC-BY-4.0
+repository-code: "https://github.com/Federico-Compagnin/d3-brane-alpha2-couplings"
+preferred-citation:
+  type: article
+  title: "Complete D3-brane actions at order (alpha')^2"
+  authors:
+    - family-names: Compagnin
+      given-names: Federico
+    - family-names: Schachner
+      given-names: Andreas
+  identifiers:
+    - type: other
+      value: "arXiv:TBA"

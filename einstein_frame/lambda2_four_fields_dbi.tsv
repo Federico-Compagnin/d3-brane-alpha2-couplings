@@ -1,0 +1,369 @@
+id	Q	n_fields	action	contains_W	coef_re	coef_im	letters	indices	latex
+lambda2_four_fields_dbi:1	2	4	DBI	false	0	-128/9	F5 F5 F5 P	aijkl bijkm abclm c	F^{(5)}_{\alpha a b c d}\,F^{(5)}_{\beta a b c e}\,F^{(5)}_{\alpha \beta \gamma d e}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:2	2	4	DBI	false	-32/9	0	F5 F5 G G	ijklm ijnop nop klm	F^{(5)}_{a b c d e}\,F^{(5)}_{a b f g h}\,G_{f g h}\,G_{c d e}
+lambda2_four_fields_dbi:3	2	4	DBI	false	8/3	0	F5 F5 G G	ijklm ijkno nop lmp	F^{(5)}_{a b c d e}\,F^{(5)}_{a b c f g}\,G_{f g h}\,G_{d e h}
+lambda2_four_fields_dbi:4	2	4	DBI	false	8/3	0	F5 F5 G G	ijklm ijkln abn abm	F^{(5)}_{a b c d e}\,F^{(5)}_{a b c d f}\,G_{\alpha \beta f}\,G_{\alpha \beta e}
+lambda2_four_fields_dbi:5	2	4	DBI	false	-4/15	0	F5 F5 G G	ijklm ijklm abn abn	F^{(5)}_{a b c d e}\,F^{(5)}_{a b c d e}\,G_{\alpha \beta f}\,G_{\alpha \beta f}
+lambda2_four_fields_dbi:6	2	4	DBI	false	-32	0	F5 F5 G G	ijklm abijn kln abm	F^{(5)}_{a b c d e}\,F^{(5)}_{\alpha \beta a b f}\,G_{c d f}\,G_{\alpha \beta e}
+lambda2_four_fields_dbi:7	2	4	DBI	false	32/3	0	F5 F5 G G	ijklm abijn klm abn	F^{(5)}_{a b c d e}\,F^{(5)}_{\alpha \beta a b f}\,G_{c d e}\,G_{\alpha \beta f}
+lambda2_four_fields_dbi:8	2	4	DBI	false	32/9	0	F5 F5 G G	aijkl aimno mno jkl	F^{(5)}_{\alpha a b c d}\,F^{(5)}_{\alpha a e f g}\,G_{e f g}\,G_{b c d}
+lambda2_four_fields_dbi:9	2	4	DBI	false	-16	0	F5 F5 G G	aijkl aijmn mno klo	F^{(5)}_{\alpha a b c d}\,F^{(5)}_{\alpha a b e f}\,G_{e f g}\,G_{c d g}
+lambda2_four_fields_dbi:10	2	4	DBI	false	16/3	0	F5 F5 G G	aijkl aijkm mno lno	F^{(5)}_{\alpha a b c d}\,F^{(5)}_{\alpha a b c e}\,G_{e f g}\,G_{d f g}
+lambda2_four_fields_dbi:11	2	4	DBI	false	32/3	0	F5 F5 G G	aijkl bijkm lmn abn	F^{(5)}_{\alpha a b c d}\,F^{(5)}_{\beta a b c e}\,G_{d e f}\,G_{\alpha \beta f}
+lambda2_four_fields_dbi:12	2	4	DBI	false	32/3	0	F5 F5 G G	aijkl bijkm bcm acl	F^{(5)}_{\alpha a b c d}\,F^{(5)}_{\beta a b c e}\,G_{\beta \gamma e}\,G_{\alpha \gamma d}
+lambda2_four_fields_dbi:13	2	4	DBI	false	-32/3	0	F5 F5 G G	aijkl bijkm bcl acm	F^{(5)}_{\alpha a b c d}\,F^{(5)}_{\beta a b c e}\,G_{\beta \gamma d}\,G_{\alpha \gamma e}
+lambda2_four_fields_dbi:14	2	4	DBI	false	-16/3	0	F5 F5 G G	aijkl bijkl bcm acm	F^{(5)}_{\alpha a b c d}\,F^{(5)}_{\beta a b c d}\,G_{\beta \gamma e}\,G_{\alpha \gamma e}
+lambda2_four_fields_dbi:15	2	4	DBI	false	16/3	0	F5 F5 G G	aijkl aijkm bcm bcl	F^{(5)}_{\alpha a b c d}\,F^{(5)}_{\alpha a b c e}\,G_{\beta \gamma e}\,G_{\beta \gamma d}
+lambda2_four_fields_dbi:16	2	4	DBI	false	-16	0	F5 F5 G G	aijkl abcim jkm bcl	F^{(5)}_{\alpha a b c d}\,F^{(5)}_{\alpha \beta \gamma a e}\,G_{b c e}\,G_{\beta \gamma d}
+lambda2_four_fields_dbi:17	2	4	DBI	false	16/3	0	F5 F5 G G	aijkl abcim jkl bcm	F^{(5)}_{\alpha a b c d}\,F^{(5)}_{\alpha \beta \gamma a e}\,G_{b c d}\,G_{\beta \gamma e}
+lambda2_four_fields_dbi:18	2	4	DBI	false	-8	0	F5 F5 G G	abijk abilm lmn jkn	F^{(5)}_{\alpha \beta a b c}\,F^{(5)}_{\alpha \beta a d e}\,G_{d e f}\,G_{b c f}
+lambda2_four_fields_dbi:19	2	4	DBI	false	-8	0	F5 F5 G G	abijk cdijk cdl abl	F^{(5)}_{\alpha \beta a b c}\,F^{(5)}_{\gamma \delta a b c}\,G_{\gamma \delta d}\,G_{\alpha \beta d}
+lambda2_four_fields_dbi:20	2	4	DBI	false	32	0	F5 F5 G G	abijk acijl cdl bdk	F^{(5)}_{\alpha \beta a b c}\,F^{(5)}_{\alpha \gamma a b d}\,G_{\gamma \delta d}\,G_{\beta \delta c}
+lambda2_four_fields_dbi:21	2	4	DBI	false	0	128	F5 G Gb P	aijkl ijm akm l	F^{(5)}_{\alpha a b c d}\,G_{a b e}\,\overline{G}_{\alpha c e}\,\mathcal{P}_{d}
+lambda2_four_fields_dbi:22	2	4	DBI	false	0	-64	F5 G Gb P	aijkl ijm akl m	F^{(5)}_{\alpha a b c d}\,G_{a b e}\,\overline{G}_{\alpha c d}\,\mathcal{P}_{e}
+lambda2_four_fields_dbi:23	2	4	DBI	false	0	-128/3	F5 G Gb P	abijk ijk abc c	F^{(5)}_{\alpha \beta a b c}\,G_{a b c}\,\overline{G}_{\alpha \beta \gamma}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:24	2	4	DBI	false	0	128/3	F5 G Gb P	abijk abc ijk c	F^{(5)}_{\alpha \beta a b c}\,G_{\alpha \beta \gamma}\,\overline{G}_{a b c}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:25	2	4	DBI	false	0	-64/3	F5 G Gb P	abcij ijk abc k	F^{(5)}_{\alpha \beta \gamma a b}\,G_{a b c}\,\overline{G}_{\alpha \beta \gamma}\,\mathcal{P}_{c}
+lambda2_four_fields_dbi:26	2	4	DBI	false	0	-128	F5 G Gb P	abcij dij abd c	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\delta a b}\,\overline{G}_{\alpha \beta \delta}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:27	2	4	DBI	false	0	-128/3	F5 G Gb P	abcij dij abc d	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\delta a b}\,\overline{G}_{\alpha \beta \gamma}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:28	2	4	DBI	false	0	128	F5 G Gb P	abcij aij bcd d	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha a b}\,\overline{G}_{\beta \gamma \delta}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:29	2	4	DBI	false	0	-128	F5 G Gb P	abcij abk ijk c	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \beta c}\,\overline{G}_{a b c}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:30	2	4	DBI	false	0	-128	F5 G Gb P	abcij abk cik j	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \beta c}\,\overline{G}_{\gamma a c}\,\mathcal{P}_{b}
+lambda2_four_fields_dbi:31	2	4	DBI	false	0	64	F5 G Gb P	abcij abk cij k	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \beta c}\,\overline{G}_{\gamma a b}\,\mathcal{P}_{c}
+lambda2_four_fields_dbi:32	2	4	DBI	false	0	128	F5 G Gb P	abcij adi bcj d	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \delta a}\,\overline{G}_{\beta \gamma b}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:33	2	4	DBI	false	0	256	F5 G Gb P	abcij abi cdj d	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \beta a}\,\overline{G}_{\gamma \delta b}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:34	2	4	DBI	false	0	128	F5 G Gb P	abcij adi bcd j	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \delta a}\,\overline{G}_{\beta \gamma \delta}\,\mathcal{P}_{b}
+lambda2_four_fields_dbi:35	2	4	DBI	false	0	-128	F5 G Gb P	abcij abd dij c	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \beta \delta}\,\overline{G}_{\delta a b}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:36	2	4	DBI	false	0	-128	F5 G Gb P	abcij abd cij d	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \beta \delta}\,\overline{G}_{\gamma a b}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:37	2	4	DBI	false	0	128/3	F5 G Gb P	abcij abc dij d	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \beta \gamma}\,\overline{G}_{\delta a b}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:38	2	4	DBI	false	0	256	F5 G Gb P	abcdi aei bce d	F^{(5)}_{\alpha \beta \gamma \delta a}\,G_{\alpha \epsilon a}\,\overline{G}_{\beta \gamma \epsilon}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:39	2	4	DBI	false	16/3	0	G G G Gb	ijk lmn lmn ijk	G_{a b c}\,G_{d e f}\,G_{d e f}\,\overline{G}_{a b c}
+lambda2_four_fields_dbi:40	2	4	DBI	false	-32	0	G G G Gb	ijk lmn ilm jkn	G_{a b c}\,G_{d e f}\,G_{a d e}\,\overline{G}_{b c f}
+lambda2_four_fields_dbi:41	2	4	DBI	false	-64	0	G G G Gb	ijk ijl alm akm	G_{a b c}\,G_{a b d}\,G_{\alpha d e}\,\overline{G}_{\alpha c e}
+lambda2_four_fields_dbi:42	2	4	DBI	false	32/3	0	G G G Gb	ijk ijk alm alm	G_{a b c}\,G_{a b c}\,G_{\alpha d e}\,\overline{G}_{\alpha d e}
+lambda2_four_fields_dbi:43	2	4	DBI	false	-32	0	G G G Gb	ijk ijl abl abk	G_{a b c}\,G_{a b d}\,G_{\alpha \beta d}\,\overline{G}_{\alpha \beta c}
+lambda2_four_fields_dbi:44	2	4	DBI	false	32/3	0	G G G Gb	ijk ijk abl abl	G_{a b c}\,G_{a b c}\,G_{\alpha \beta d}\,\overline{G}_{\alpha \beta d}
+lambda2_four_fields_dbi:45	2	4	DBI	false	-32/9	0	G G G Gb	ijk ijk abc abc	G_{a b c}\,G_{a b c}\,G_{\alpha \beta \gamma}\,\overline{G}_{\alpha \beta \gamma}
+lambda2_four_fields_dbi:46	2	4	DBI	false	64	0	G G G Gb	ijk ail abl bjk	G_{a b c}\,G_{\alpha a d}\,G_{\alpha \beta d}\,\overline{G}_{\beta b c}
+lambda2_four_fields_dbi:47	2	4	DBI	false	64	0	G G G Gb	ijk aij abl bkl	G_{a b c}\,G_{\alpha a b}\,G_{\alpha \beta d}\,\overline{G}_{\beta c d}
+lambda2_four_fields_dbi:48	2	4	DBI	false	-16	0	G G G Gb	ijk abl abl ijk	G_{a b c}\,G_{\alpha \beta d}\,G_{\alpha \beta d}\,\overline{G}_{a b c}
+lambda2_four_fields_dbi:49	2	4	DBI	false	64	0	G G G Gb	ijk abl abi jkl	G_{a b c}\,G_{\alpha \beta d}\,G_{\alpha \beta a}\,\overline{G}_{b c d}
+lambda2_four_fields_dbi:50	2	4	DBI	false	32	0	G G G Gb	ijk abi abc cjk	G_{a b c}\,G_{\alpha \beta a}\,G_{\alpha \beta \gamma}\,\overline{G}_{\gamma b c}
+lambda2_four_fields_dbi:51	2	4	DBI	false	-64	0	G G G Gb	aij bck bci ajk	G_{\alpha a b}\,G_{\beta \gamma c}\,G_{\beta \gamma a}\,\overline{G}_{\alpha b c}
+lambda2_four_fields_dbi:52	2	4	DBI	false	64	0	G G G Gb	aij bck abk cij	G_{\alpha a b}\,G_{\beta \gamma c}\,G_{\alpha \beta c}\,\overline{G}_{\gamma a b}
+lambda2_four_fields_dbi:53	2	4	DBI	false	64/3	0	G G G Gb	abi acj bck ijk	G_{\alpha \beta a}\,G_{\alpha \gamma b}\,G_{\beta \gamma c}\,\overline{G}_{a b c}
+lambda2_four_fields_dbi:54	2	4	DBI	false	32	0	G G G Gb	abi cdj cdj abi	G_{\alpha \beta a}\,G_{\gamma \delta b}\,G_{\gamma \delta b}\,\overline{G}_{\alpha \beta a}
+lambda2_four_fields_dbi:55	2	4	DBI	false	-128	0	G G G Gb	abi cdj acj bdi	G_{\alpha \beta a}\,G_{\gamma \delta b}\,G_{\alpha \gamma b}\,\overline{G}_{\beta \delta a}
+lambda2_four_fields_dbi:56	2	4	DBI	false	64	0	G G G Gb	abi acj bcd dij	G_{\alpha \beta a}\,G_{\alpha \gamma b}\,G_{\beta \gamma \delta}\,\overline{G}_{\delta a b}
+lambda2_four_fields_dbi:57	2	4	DBI	false	-64	0	G G G Gb	abi cdi cde abe	G_{\alpha \beta a}\,G_{\gamma \delta a}\,G_{\gamma \delta \epsilon}\,\overline{G}_{\alpha \beta \epsilon}
+lambda2_four_fields_dbi:58	2	4	DBI	false	64	0	G G G Gb	abi aci cde bde	G_{\alpha \beta a}\,G_{\alpha \gamma a}\,G_{\gamma \delta \epsilon}\,\overline{G}_{\beta \delta \epsilon}
+lambda2_four_fields_dbi:59	2	4	DBI	false	-256	0	G G P Pb	ijk ijl l k	G_{a b c}\,G_{a b d}\,\mathcal{P}_{d}\,\overline{\mathcal{P}}_{c}
+lambda2_four_fields_dbi:60	2	4	DBI	false	128/3	0	G G P Pb	ijk ijk l l	G_{a b c}\,G_{a b c}\,\mathcal{P}_{d}\,\overline{\mathcal{P}}_{d}
+lambda2_four_fields_dbi:61	2	4	DBI	false	256/3	0	G G P Pb	ijk ijk a a	G_{a b c}\,G_{a b c}\,\mathcal{P}_{\alpha}\,\overline{\mathcal{P}}_{\alpha}
+lambda2_four_fields_dbi:62	2	4	DBI	false	-256	0	G G P Pb	ijk aij a k	G_{a b c}\,G_{\alpha a b}\,\mathcal{P}_{\alpha}\,\overline{\mathcal{P}}_{c}
+lambda2_four_fields_dbi:63	2	4	DBI	false	256	0	G G P Pb	abi abj j i	G_{\alpha \beta a}\,G_{\alpha \beta b}\,\mathcal{P}_{b}\,\overline{\mathcal{P}}_{a}
+lambda2_four_fields_dbi:64	2	4	DBI	false	-128	0	G G P Pb	abi abi j j	G_{\alpha \beta a}\,G_{\alpha \beta a}\,\mathcal{P}_{b}\,\overline{\mathcal{P}}_{b}
+lambda2_four_fields_dbi:65	2	4	DBI	false	-1024	0	G G P Pb	abi aci c b	G_{\alpha \beta a}\,G_{\alpha \gamma a}\,\mathcal{P}_{\gamma}\,\overline{\mathcal{P}}_{\beta}
+lambda2_four_fields_dbi:66	2	4	DBI	false	256	0	G G P Pb	abi abi c c	G_{\alpha \beta a}\,G_{\alpha \beta a}\,\mathcal{P}_{\gamma}\,\overline{\mathcal{P}}_{\gamma}
+lambda2_four_fields_dbi:67	2	4	DBI	false	512	0	G G P Pb	abi abc c i	G_{\alpha \beta a}\,G_{\alpha \beta \gamma}\,\mathcal{P}_{\gamma}\,\overline{\mathcal{P}}_{a}
+lambda2_four_fields_dbi:68	2	4	DBI	false	-2048	0	G G P Pb	abc abd d c	G_{\alpha \beta \gamma}\,G_{\alpha \beta \delta}\,\mathcal{P}_{\delta}\,\overline{\mathcal{P}}_{\gamma}
+lambda2_four_fields_dbi:69	2	4	DBI	false	512	0	G G P Pb	abc abc d d	G_{\alpha \beta \gamma}\,G_{\alpha \beta \gamma}\,\mathcal{P}_{\delta}\,\overline{\mathcal{P}}_{\delta}
+lambda2_four_fields_dbi:70	2	4	DBI	false	512	0	Gb Gb P P	abi aci c b	\overline{G}_{\alpha \beta a}\,\overline{G}_{\alpha \gamma a}\,\mathcal{P}_{\gamma}\,\mathcal{P}_{\beta}
+lambda2_four_fields_dbi:71	2	4	DBI	false	-512	0	Gb Gb P P	abc abd d c	\overline{G}_{\alpha \beta \gamma}\,\overline{G}_{\alpha \beta \delta}\,\mathcal{P}_{\delta}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:72	2	4	DBI	false	16/9	0	G G G Gb epsT epsN	ijk lmn alo bcd abcd ijkmno	G_{a b c}\,G_{d e f}\,G_{\alpha d g}\,\overline{G}_{\beta \gamma \delta}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,(\varepsilon_N)_{a b c e f g}
+lambda2_four_fields_dbi:73	2	4	DBI	false	-4/3	0	G G G Gb epsT epsN	ijk lmn abo cdl abcd ijkmno	G_{a b c}\,G_{d e f}\,G_{\alpha \beta g}\,\overline{G}_{\gamma \delta d}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,(\varepsilon_N)_{a b c e f g}
+lambda2_four_fields_dbi:74	2	4	DBI	false	4/3	0	G G G Gb epsT epsN	ijk lmn abl cdo abcd ijkmno	G_{a b c}\,G_{d e f}\,G_{\alpha \beta d}\,\overline{G}_{\gamma \delta g}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,(\varepsilon_N)_{a b c e f g}
+lambda2_four_fields_dbi:75	2	4	DBI	false	16/9	0	G G G Gb epsT epsN	ijk lmn abc dlo abcd ijkmno	G_{a b c}\,G_{d e f}\,G_{\alpha \beta \gamma}\,\overline{G}_{\delta d g}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,(\varepsilon_N)_{a b c e f g}
+lambda2_four_fields_dbi:76	2	4	DBI	false	-4/9	0	G G G Gb epsT epsN	ijk abl cdl mno abcd ijkmno	G_{a b c}\,G_{\alpha \beta d}\,G_{\gamma \delta d}\,\overline{G}_{e f g}\,(\varepsilon_T)_{\alpha \beta \gamma \delta}\,(\varepsilon_N)_{a b c e f g}
+lambda2_four_fields_dbi:77	2	4	DBI	false	-16/9	0	G G G Gb epsT epsN	abi cdj cek lmn abde ijklmn	G_{\alpha \beta a}\,G_{\gamma \delta b}\,G_{\gamma \epsilon c}\,\overline{G}_{d e f}\,(\varepsilon_T)_{\alpha \beta \delta \epsilon}\,(\varepsilon_N)_{a b c d e f}
+lambda2_four_fields_dbi:78	2	4	DBI	false	0	128	F5 G G Om	aijkl ijm bkm lab	F^{(5)}_{\alpha a b c d}\,G_{a b e}\,G_{\beta c e}\,\Omega_{d \alpha \beta}
+lambda2_four_fields_dbi:79	2	4	DBI	false	0	-64	F5 G G Om	aijkl ijm bkl mab	F^{(5)}_{\alpha a b c d}\,G_{a b e}\,G_{\beta c d}\,\Omega_{e \alpha \beta}
+lambda2_four_fields_dbi:80	2	4	DBI	false	0	-128	F5 G G Om	abijk ijl ack lbc	F^{(5)}_{\alpha \beta a b c}\,G_{a b d}\,G_{\alpha \gamma c}\,\Omega_{d \beta \gamma}
+lambda2_four_fields_dbi:81	2	4	DBI	false	0	128/3	F5 G G Om	abijk ijk acl lbc	F^{(5)}_{\alpha \beta a b c}\,G_{a b c}\,G_{\alpha \gamma d}\,\Omega_{d \beta \gamma}
+lambda2_four_fields_dbi:82	2	4	DBI	false	0	-64	F5 G G Om	abcij ijk abd kcd	F^{(5)}_{\alpha \beta \gamma a b}\,G_{a b c}\,G_{\alpha \beta \delta}\,\Omega_{c \gamma \delta}
+lambda2_four_fields_dbi:83	2	4	DBI	false	0	-128	F5 G G Om	abcij dik abk jcd	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\delta a c}\,G_{\alpha \beta c}\,\Omega_{b \gamma \delta}
+lambda2_four_fields_dbi:84	2	4	DBI	false	0	64	F5 G G Om	abcij dij abk kcd	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\delta a b}\,G_{\alpha \beta c}\,\Omega_{c \gamma \delta}
+lambda2_four_fields_dbi:85	2	4	DBI	false	0	256	F5 G G Om	abcij aik bdj kcd	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha a c}\,G_{\beta \delta b}\,\Omega_{c \gamma \delta}
+lambda2_four_fields_dbi:86	2	4	DBI	false	0	256	F5 G G Om	abcij dei abd jce	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\delta \epsilon a}\,G_{\alpha \beta \delta}\,\Omega_{b \gamma \epsilon}
+lambda2_four_fields_dbi:87	2	4	DBI	false	0	256	F5 G G Om	abcij adi bde jce	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \delta a}\,G_{\beta \delta \epsilon}\,\Omega_{b \gamma \epsilon}
+lambda2_four_fields_dbi:88	2	4	DBI	true	0	-64/3	F5 G Gw R	ijklm ijk ab lmab	F^{(5)}_{a b c d e}\,G_{a b c}\,\mathcal{W}_{\alpha \beta}\,R_{d e \alpha \beta}
+lambda2_four_fields_dbi:89	2	4	DBI	true	0	64	F5 G Gw R	abijk cdi cd jkab	F^{(5)}_{\alpha \beta a b c}\,G_{\gamma \delta a}\,\mathcal{W}_{\gamma \delta}\,R_{b c \alpha \beta}
+lambda2_four_fields_dbi:90	2	4	DBI	true	0	-64	F5 G Gw R	abijk cdi ab jkcd	F^{(5)}_{\alpha \beta a b c}\,G_{\gamma \delta a}\,\mathcal{W}_{\alpha \beta}\,R_{b c \gamma \delta}
+lambda2_four_fields_dbi:91	2	4	DBI	true	0	-256	F5 G Gw R	abijk aci cd jkbd	F^{(5)}_{\alpha \beta a b c}\,G_{\alpha \gamma a}\,\mathcal{W}_{\gamma \delta}\,R_{b c \beta \delta}
+lambda2_four_fields_dbi:92	2	4	DBI	true	0	64	F5 G Gw R	abijk abi cd jkcd	F^{(5)}_{\alpha \beta a b c}\,G_{\alpha \beta a}\,\mathcal{W}_{\gamma \delta}\,R_{b c \gamma \delta}
+lambda2_four_fields_dbi:93	2	4	DBI	true	0	-128	F5 G Gw R	abcij ijk ad dkbc	F^{(5)}_{\alpha \beta \gamma a b}\,G_{a b c}\,\mathcal{W}_{\alpha \delta}\,R_{\delta c \beta \gamma}
+lambda2_four_fields_dbi:94	2	4	DBI	true	0	256	F5 G Gw R	abcij dei ad ejbc	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\delta \epsilon a}\,\mathcal{W}_{\alpha \delta}\,R_{\epsilon b \beta \gamma}
+lambda2_four_fields_dbi:95	2	4	DBI	true	0	-256	F5 G Gw R	abcij dei ab djce	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\delta \epsilon a}\,\mathcal{W}_{\alpha \beta}\,R_{\delta b \gamma \epsilon}
+lambda2_four_fields_dbi:96	2	4	DBI	true	0	-512	F5 G Gw R	abcij adi be ejcd	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \delta a}\,\mathcal{W}_{\beta \epsilon}\,R_{\epsilon b \gamma \delta}
+lambda2_four_fields_dbi:97	2	4	DBI	true	0	512	F5 G Gw R	abcij adi be djce	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \delta a}\,\mathcal{W}_{\beta \epsilon}\,R_{\delta b \gamma \epsilon}
+lambda2_four_fields_dbi:98	2	4	DBI	true	0	-256	F5 G Gw R	abcij abi de djce	F^{(5)}_{\alpha \beta \gamma a b}\,G_{\alpha \beta a}\,\mathcal{W}_{\delta \epsilon}\,R_{\delta b \gamma \epsilon}
+lambda2_four_fields_dbi:99	2	4	DBI	true	0	64	F5 G Gw R	abcdi ijk ab jkcd	F^{(5)}_{\alpha \beta \gamma \delta a}\,G_{a b c}\,\mathcal{W}_{\alpha \beta}\,R_{b c \gamma \delta}
+lambda2_four_fields_dbi:100	2	4	DBI	true	0	-256	F5 G Gw R	abcdi aej be ijcd	F^{(5)}_{\alpha \beta \gamma \delta a}\,G_{\alpha \epsilon b}\,\mathcal{W}_{\beta \epsilon}\,R_{a b \gamma \delta}
+lambda2_four_fields_dbi:101	2	4	DBI	true	0	-256	F5 G Gw R	abcdi aej bc ejdi	F^{(5)}_{\alpha \beta \gamma \delta a}\,G_{\alpha \epsilon b}\,\mathcal{W}_{\beta \gamma}\,R_{\epsilon b \delta a}
+lambda2_four_fields_dbi:102	2	4	DBI	true	0	-256	F5 G Gw R	abcdi abj ce ejdi	F^{(5)}_{\alpha \beta \gamma \delta a}\,G_{\alpha \beta b}\,\mathcal{W}_{\gamma \epsilon}\,R_{\epsilon b \delta a}
+lambda2_four_fields_dbi:103	2	4	DBI	true	0	-64	F5 G Gw R	abcdi efi ab efcd	F^{(5)}_{\alpha \beta \gamma \delta a}\,G_{\epsilon \zeta a}\,\mathcal{W}_{\alpha \beta}\,R_{\epsilon \zeta \gamma \delta}
+lambda2_four_fields_dbi:104	2	4	DBI	true	0	64	F5 G Gw R	abcdi abi ef efcd	F^{(5)}_{\alpha \beta \gamma \delta a}\,G_{\alpha \beta a}\,\mathcal{W}_{\epsilon \zeta}\,R_{\epsilon \zeta \gamma \delta}
+lambda2_four_fields_dbi:105	2	4	DBI	false	-256	0	G Gb Om P	ijk aij kab b	G_{a b c}\,\overline{G}_{\alpha a b}\,\Omega_{c \alpha \beta}\,\mathcal{P}_{\beta}
+lambda2_four_fields_dbi:106	2	4	DBI	false	-512	0	G Gb Om P	aij abi jbc c	G_{\alpha a b}\,\overline{G}_{\alpha \beta a}\,\Omega_{b \beta \gamma}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:107	2	4	DBI	false	768	0	G Gb Om P	abi abc icd d	G_{\alpha \beta a}\,\overline{G}_{\alpha \beta \gamma}\,\Omega_{a \gamma \delta}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:108	2	4	DBI	false	-1024	0	G Gb Om P	abc adi ibd c	G_{\alpha \beta \gamma}\,\overline{G}_{\alpha \delta a}\,\Omega_{a \beta \delta}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:109	2	4	DBI	true	-256	0	G Gwb P R	ijk ab i jkab	G_{a b c}\,\overline{\mathcal{W}}_{\alpha \beta}\,\mathcal{P}_{a}\,R_{b c \alpha \beta}
+lambda2_four_fields_dbi:110	2	4	DBI	true	512	0	G Gwb P R	aij bc b ijac	G_{\alpha a b}\,\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{P}_{\beta}\,R_{a b \alpha \gamma}
+lambda2_four_fields_dbi:111	2	4	DBI	true	-256	0	G Gwb P R	aij bc a ijbc	G_{\alpha a b}\,\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{P}_{\alpha}\,R_{a b \beta \gamma}
+lambda2_four_fields_dbi:112	2	4	DBI	true	-1024	0	G Gwb P R	abi ac j ijbc	G_{\alpha \beta a}\,\overline{\mathcal{W}}_{\alpha \gamma}\,\mathcal{P}_{b}\,R_{a b \beta \gamma}
+lambda2_four_fields_dbi:113	2	4	DBI	true	512	0	G Gwb P R	abi cd i cdab	G_{\alpha \beta a}\,\overline{\mathcal{W}}_{\gamma \delta}\,\mathcal{P}_{a}\,R_{\gamma \delta \alpha \beta}
+lambda2_four_fields_dbi:114	2	4	DBI	true	1024	0	G Gwb P R	abi cd c diab	G_{\alpha \beta a}\,\overline{\mathcal{W}}_{\gamma \delta}\,\mathcal{P}_{\gamma}\,R_{\delta a \alpha \beta}
+lambda2_four_fields_dbi:115	2	4	DBI	true	1024	0	G Gwb P R	abi ac d dibc	G_{\alpha \beta a}\,\overline{\mathcal{W}}_{\alpha \gamma}\,\mathcal{P}_{\delta}\,R_{\delta a \beta \gamma}
+lambda2_four_fields_dbi:116	2	4	DBI	true	1024	0	G Gwb P R	abi ac d cibd	G_{\alpha \beta a}\,\overline{\mathcal{W}}_{\alpha \gamma}\,\mathcal{P}_{\delta}\,R_{\gamma a \beta \delta}
+lambda2_four_fields_dbi:117	2	4	DBI	true	256	0	G Gwb P R	abc de a debc	G_{\alpha \beta \gamma}\,\overline{\mathcal{W}}_{\delta \epsilon}\,\mathcal{P}_{\alpha}\,R_{\delta \epsilon \beta \gamma}
+lambda2_four_fields_dbi:118	2	4	DBI	true	-512	0	Gb Gw P R	aij bc b ijac	\overline{G}_{\alpha a b}\,\mathcal{W}_{\beta \gamma}\,\mathcal{P}_{\beta}\,R_{a b \alpha \gamma}
+lambda2_four_fields_dbi:119	2	4	DBI	true	256	0	Gb Gw P R	aij bc a ijbc	\overline{G}_{\alpha a b}\,\mathcal{W}_{\beta \gamma}\,\mathcal{P}_{\alpha}\,R_{a b \beta \gamma}
+lambda2_four_fields_dbi:120	2	4	DBI	true	256	0	Gb Gw P R	abc de a debc	\overline{G}_{\alpha \beta \gamma}\,\mathcal{W}_{\delta \epsilon}\,\mathcal{P}_{\alpha}\,R_{\delta \epsilon \beta \gamma}
+lambda2_four_fields_dbi:121	2	4	DBI	false	2048	0	Om P P Pb	iab i a b	\Omega_{a \alpha \beta}\,\mathcal{P}_{a}\,\mathcal{P}_{\alpha}\,\overline{\mathcal{P}}_{\beta}
+lambda2_four_fields_dbi:122	2	4	DBI	true	0	128	F5 G Gw R	abijk ijl ab lmkm	F^{(5)}_{\alpha \beta a b c}\,G_{a b d}\,\mathcal{W}_{\alpha \beta}\,R_{d e c e}
+lambda2_four_fields_dbi:123	2	4	DBI	true	0	-128	F5 G Gw R	abcij ijk ab klcl	F^{(5)}_{\alpha \beta \gamma a b}\,G_{a b c}\,\mathcal{W}_{\alpha \beta}\,R_{c d \gamma d}
+lambda2_four_fields_dbi:124	2	4	DBI	true	-512	0	G Gwb P R	abi ab j jkik	G_{\alpha \beta a}\,\overline{\mathcal{W}}_{\alpha \beta}\,\mathcal{P}_{b}\,R_{b c a c}
+lambda2_four_fields_dbi:125	2	4	DBI	true	1024	0	G Gwb P R	abi ac i cjbj	G_{\alpha \beta a}\,\overline{\mathcal{W}}_{\alpha \gamma}\,\mathcal{P}_{a}\,R_{\gamma b \beta b}
+lambda2_four_fields_dbi:126	2	4	DBI	true	-1024	0	G Gwb P R	abi ac c ijbj	G_{\alpha \beta a}\,\overline{\mathcal{W}}_{\alpha \gamma}\,\mathcal{P}_{\gamma}\,R_{a b \beta b}
+lambda2_four_fields_dbi:127	2	4	DBI	true	0	-64/3	F5 G Gw R	abijk ijk ab lmlm	F^{(5)}_{\alpha \beta a b c}\,G_{a b c}\,\mathcal{W}_{\alpha \beta}\,R_{d e d e}
+lambda2_four_fields_dbi:128	2	4	DBI	true	256	0	G Gwb P R	abi ab i jkjk	G_{\alpha \beta a}\,\overline{\mathcal{W}}_{\alpha \beta}\,\mathcal{P}_{a}\,R_{b c b c}
+lambda2_four_fields_dbi:129	2	4	DBI	true	16/5	0	DF5 F5 G Gw	ijklmn jklmn abi ab	\nabla_{a}F^{(5)}_{b c d e f}\,F^{(5)}_{b c d e f}\,G_{\alpha \beta a}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:130	2	4	DBI	true	32/3	0	DF5 F5 G Gw	ijklmn abjkl imn ab	\nabla_{a}F^{(5)}_{b c d e f}\,F^{(5)}_{\alpha \beta b c d}\,G_{a e f}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:131	2	4	DBI	true	-256/3	0	DF5 F5 G Gw	iajklm bjkln imn ab	\nabla_{a}F^{(5)}_{\alpha b c d e}\,F^{(5)}_{\beta b c d f}\,G_{a e f}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:132	2	4	DBI	true	128	0	DF5 F5 G Gw	iajklm bijkn lmn ab	\nabla_{a}F^{(5)}_{\alpha b c d e}\,F^{(5)}_{\beta a b c f}\,G_{d e f}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:133	2	4	DBI	true	64/3	0	DF5 F5 G Gw	iajklm bjklm aci bc	\nabla_{a}F^{(5)}_{\alpha b c d e}\,F^{(5)}_{\beta b c d e}\,G_{\alpha \gamma a}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:134	2	4	DBI	true	256/3	0	DF5 F5 G Gw	iajklm bijkl acm bc	\nabla_{a}F^{(5)}_{\alpha b c d e}\,F^{(5)}_{\beta a b c d}\,G_{\alpha \gamma e}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:135	2	4	DBI	true	-32/3	0	DF5 F5 G Gw	iajklm ajklm bci bc	\nabla_{a}F^{(5)}_{\alpha b c d e}\,F^{(5)}_{\alpha b c d e}\,G_{\beta \gamma a}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:136	2	4	DBI	true	-128/3	0	DF5 F5 G Gw	iajklm aijkl bcm bc	\nabla_{a}F^{(5)}_{\alpha b c d e}\,F^{(5)}_{\alpha a b c d}\,G_{\beta \gamma e}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:137	2	4	DBI	true	-32	0	DF5 F5 G Gw	iabjkl ijkmn lmn ab	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,F^{(5)}_{a b c e f}\,G_{d e f}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:138	2	4	DBI	true	-128	0	DF5 F5 G Gw	iabjkl ijklm acm bc	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,F^{(5)}_{a b c d e}\,G_{\alpha \gamma e}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:139	2	4	DBI	true	-64/3	0	DF5 F5 G Gw	iabjkl cdjkl cdi ab	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,F^{(5)}_{\gamma \delta b c d}\,G_{\gamma \delta a}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:140	2	4	DBI	true	32	0	DF5 F5 G Gw	iabjkl cdijk cdl ab	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,F^{(5)}_{\gamma \delta a b c}\,G_{\gamma \delta d}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:141	2	4	DBI	true	256/3	0	DF5 F5 G Gw	iabjkl cdjkl aci bd	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,F^{(5)}_{\gamma \delta b c d}\,G_{\alpha \gamma a}\,\mathcal{W}_{\beta \delta}
+lambda2_four_fields_dbi:142	2	4	DBI	true	-32	0	DF5 F5 G Gw	iabjkl cdijk abl cd	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,F^{(5)}_{\gamma \delta a b c}\,G_{\alpha \beta d}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:143	2	4	DBI	true	-128	0	DF5 F5 G Gw	iabjkl acijk cdl bd	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,F^{(5)}_{\alpha \gamma a b c}\,G_{\gamma \delta d}\,\mathcal{W}_{\beta \delta}
+lambda2_four_fields_dbi:144	2	4	DBI	true	32	0	DF5 F5 G Gw	iabjkl abijk cdl cd	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,F^{(5)}_{\alpha \beta a b c}\,G_{\gamma \delta d}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:145	2	4	DBI	true	-32/3	0	DF5 F5 G Gw	iabjkl abcdi jkl cd	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,F^{(5)}_{\alpha \beta \gamma \delta a}\,G_{b c d}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:146	2	4	DBI	true	-32	0	DF5 F5 G Gw	iabcdj abikl jkl cd	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,F^{(5)}_{\alpha \beta a c d}\,G_{b c d}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:147	2	4	DBI	true	32	0	DF5 F5 G Gw	iabcdj abefi efj cd	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,F^{(5)}_{\alpha \beta \epsilon \zeta a}\,G_{\epsilon \zeta b}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:148	2	4	DBI	true	128/3	0	DF5 F5 G Gw	abijkl ijklm bcm ac	\nabla_{\alpha}F^{(5)}_{\beta a b c d}\,F^{(5)}_{a b c d e}\,G_{\beta \gamma e}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:149	2	4	DBI	true	0	-128/3	DF5 G Gwb P	iabjkl jkl ab i	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,G_{b c d}\,\overline{\mathcal{W}}_{\alpha \beta}\,\mathcal{P}_{a}
+lambda2_four_fields_dbi:150	2	4	DBI	true	0	128	DF5 G Gwb P	iabjkl ijk ab l	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,G_{a b c}\,\overline{\mathcal{W}}_{\alpha \beta}\,\mathcal{P}_{d}
+lambda2_four_fields_dbi:151	2	4	DBI	true	0	256	DF5 G Gwb P	iabcdj aij bc d	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,G_{\alpha a b}\,\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:152	2	4	DBI	true	0	128	DF5 G Gwb P	iabcdj abj cd i	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,G_{\alpha \beta b}\,\overline{\mathcal{W}}_{\gamma \delta}\,\mathcal{P}_{a}
+lambda2_four_fields_dbi:153	2	4	DBI	true	0	128	DF5 G Gwb P	iabcdj abi cd j	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,G_{\alpha \beta a}\,\overline{\mathcal{W}}_{\gamma \delta}\,\mathcal{P}_{b}
+lambda2_four_fields_dbi:154	2	4	DBI	true	0	-128/3	DF5 G Gwb P	abcijk ijk bc a	\nabla_{\alpha}F^{(5)}_{\beta \gamma a b c}\,G_{a b c}\,\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:155	2	4	DBI	true	0	-128	DF5 G Gwb P	abcdij bij cd a	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,G_{\beta a b}\,\overline{\mathcal{W}}_{\gamma \delta}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:156	2	4	DBI	true	0	-256	DF5 G Gwb P	abcdij bij ac d	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,G_{\beta a b}\,\overline{\mathcal{W}}_{\alpha \gamma}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:157	2	4	DBI	true	0	128	DF5 G Gwb P	abcdei bci de a	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta \epsilon a}\,G_{\beta \gamma a}\,\overline{\mathcal{W}}_{\delta \epsilon}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:158	2	4	DBI	true	0	-256	DF5 Gb Gw P	iabcdj aij bc d	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,\overline{G}_{\alpha a b}\,\mathcal{W}_{\beta \gamma}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:159	2	4	DBI	true	0	128	DF5 Gb Gw P	abcdij bij cd a	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,\overline{G}_{\beta a b}\,\mathcal{W}_{\gamma \delta}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:160	2	4	DBI	true	0	256	DF5 Gb Gw P	abcdij bij ac d	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,\overline{G}_{\beta a b}\,\mathcal{W}_{\alpha \gamma}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:161	2	4	DBI	true	128/3	0	DG F5 F5 Gw	iajk jklmn bilmn ab	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{b c d e f}\,F^{(5)}_{\beta a d e f}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:162	2	4	DBI	true	128/3	0	DG F5 F5 Gw	iajk bcdjk bcdei ae	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{\beta \gamma \delta b c}\,F^{(5)}_{\beta \gamma \delta \epsilon a}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:163	2	4	DBI	true	0	-128	DG F5 Gwb P	iajk abcjk bc i	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{\alpha \beta \gamma b c}\,\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{P}_{a}
+lambda2_four_fields_dbi:164	2	4	DBI	true	0	-256	DG F5 Gwb P	iajk abcij bc k	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{\alpha \beta \gamma a b}\,\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{P}_{c}
+lambda2_four_fields_dbi:165	2	4	DBI	true	0	256	DG F5 Gwb P	iabj acdij cd b	\mathcal D_{a}G_{\alpha \beta b}\,F^{(5)}_{\alpha \gamma \delta a b}\,\overline{\mathcal{W}}_{\gamma \delta}\,\mathcal{P}_{\beta}
+lambda2_four_fields_dbi:166	2	4	DBI	true	0	-512	DG F5 Gwb P	iabj acdij bc d	\mathcal D_{a}G_{\alpha \beta b}\,F^{(5)}_{\alpha \gamma \delta a b}\,\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:167	2	4	DBI	true	0	256	DG F5 Gwb P	iabj abcij cd d	\mathcal D_{a}G_{\alpha \beta b}\,F^{(5)}_{\alpha \beta \gamma a b}\,\overline{\mathcal{W}}_{\gamma \delta}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:168	2	4	DBI	true	0	256	DG F5 Gwb P	iabc abdij cd j	\mathcal D_{a}G_{\alpha \beta \gamma}\,F^{(5)}_{\alpha \beta \delta a b}\,\overline{\mathcal{W}}_{\gamma \delta}\,\mathcal{P}_{b}
+lambda2_four_fields_dbi:169	2	4	DBI	true	0	-128	DG F5 Gwb P	abij bcdij cd a	\mathcal D_{\alpha}G_{\beta a b}\,F^{(5)}_{\beta \gamma \delta a b}\,\overline{\mathcal{W}}_{\gamma \delta}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:170	2	4	DBI	true	0	-256	DG F5 Gwb P	abci bcdij ad j	\mathcal D_{\alpha}G_{\beta \gamma a}\,F^{(5)}_{\beta \gamma \delta a b}\,\overline{\mathcal{W}}_{\alpha \delta}\,\mathcal{P}_{b}
+lambda2_four_fields_dbi:171	2	4	DBI	true	-32	0	DG G G Gwb	iajk ijk abc bc	\mathcal D_{a}G_{\alpha b c}\,G_{a b c}\,G_{\alpha \beta \gamma}\,\overline{\mathcal{W}}_{\beta \gamma}
+lambda2_four_fields_dbi:172	2	4	DBI	true	-64	0	DG G G Gwb	iajk bjk bci ac	\mathcal D_{a}G_{\alpha b c}\,G_{\beta b c}\,G_{\beta \gamma a}\,\overline{\mathcal{W}}_{\alpha \gamma}
+lambda2_four_fields_dbi:173	2	4	DBI	true	-128	0	DG G G Gwb	iajk bij bck ac	\mathcal D_{a}G_{\alpha b c}\,G_{\beta a b}\,G_{\beta \gamma c}\,\overline{\mathcal{W}}_{\alpha \gamma}
+lambda2_four_fields_dbi:174	2	4	DBI	true	32	0	DG G G Gwb	iajk ajk bci bc	\mathcal D_{a}G_{\alpha b c}\,G_{\alpha b c}\,G_{\beta \gamma a}\,\overline{\mathcal{W}}_{\beta \gamma}
+lambda2_four_fields_dbi:175	2	4	DBI	true	64	0	DG G G Gwb	iajk aij bck bc	\mathcal D_{a}G_{\alpha b c}\,G_{\alpha a b}\,G_{\beta \gamma c}\,\overline{\mathcal{W}}_{\beta \gamma}
+lambda2_four_fields_dbi:176	2	4	DBI	true	32	0	DG G G Gwb	iabj jkl ikl ab	\mathcal D_{a}G_{\alpha \beta b}\,G_{b c d}\,G_{a c d}\,\overline{\mathcal{W}}_{\alpha \beta}
+lambda2_four_fields_dbi:177	2	4	DBI	true	128	0	DG G G Gwb	iabj ijk ack bc	\mathcal D_{a}G_{\alpha \beta b}\,G_{a b c}\,G_{\alpha \gamma c}\,\overline{\mathcal{W}}_{\beta \gamma}
+lambda2_four_fields_dbi:178	2	4	DBI	true	-32	0	DG G G Gwb	iabj cdj cdi ab	\mathcal D_{a}G_{\alpha \beta b}\,G_{\gamma \delta b}\,G_{\gamma \delta a}\,\overline{\mathcal{W}}_{\alpha \beta}
+lambda2_four_fields_dbi:179	2	4	DBI	true	-128	0	DG G G Gwb	iabj cdj aci bd	\mathcal D_{a}G_{\alpha \beta b}\,G_{\gamma \delta b}\,G_{\alpha \gamma a}\,\overline{\mathcal{W}}_{\beta \delta}
+lambda2_four_fields_dbi:180	2	4	DBI	true	128	0	DG G G Gwb	iabj cdi acj bd	\mathcal D_{a}G_{\alpha \beta b}\,G_{\gamma \delta a}\,G_{\alpha \gamma b}\,\overline{\mathcal{W}}_{\beta \delta}
+lambda2_four_fields_dbi:181	2	4	DBI	true	-32	0	DG G G Gwb	iabj cdj abi cd	\mathcal D_{a}G_{\alpha \beta b}\,G_{\gamma \delta b}\,G_{\alpha \beta a}\,\overline{\mathcal{W}}_{\gamma \delta}
+lambda2_four_fields_dbi:182	2	4	DBI	true	-32	0	DG G G Gwb	iabj cdi abj cd	\mathcal D_{a}G_{\alpha \beta b}\,G_{\gamma \delta a}\,G_{\alpha \beta b}\,\overline{\mathcal{W}}_{\gamma \delta}
+lambda2_four_fields_dbi:183	2	4	DBI	true	128	0	DG G G Gwb	iabj acj bdi cd	\mathcal D_{a}G_{\alpha \beta b}\,G_{\alpha \gamma b}\,G_{\beta \delta a}\,\overline{\mathcal{W}}_{\gamma \delta}
+lambda2_four_fields_dbi:184	2	4	DBI	true	32	0	DG G G Gwb	iabc ijk ajk bc	\mathcal D_{a}G_{\alpha \beta \gamma}\,G_{a b c}\,G_{\alpha b c}\,\overline{\mathcal{W}}_{\beta \gamma}
+lambda2_four_fields_dbi:185	2	4	DBI	true	128	0	DG G G Gwb	iabc aij bdj cd	\mathcal D_{a}G_{\alpha \beta \gamma}\,G_{\alpha a b}\,G_{\beta \delta b}\,\overline{\mathcal{W}}_{\gamma \delta}
+lambda2_four_fields_dbi:186	2	4	DBI	true	-128	0	DG G G Gwb	iabc dei abd ce	\mathcal D_{a}G_{\alpha \beta \gamma}\,G_{\delta \epsilon a}\,G_{\alpha \beta \delta}\,\overline{\mathcal{W}}_{\gamma \epsilon}
+lambda2_four_fields_dbi:187	2	4	DBI	true	-64	0	DG G G Gwb	abij ijk bck ac	\mathcal D_{\alpha}G_{\beta a b}\,G_{a b c}\,G_{\beta \gamma c}\,\overline{\mathcal{W}}_{\alpha \gamma}
+lambda2_four_fields_dbi:188	2	4	DBI	true	-128	0	DG G G Gwb	abij cdi bcj ad	\mathcal D_{\alpha}G_{\beta a b}\,G_{\gamma \delta a}\,G_{\beta \gamma b}\,\overline{\mathcal{W}}_{\alpha \delta}
+lambda2_four_fields_dbi:189	2	4	DBI	true	128	0	DG G G Gwb	abci dij bdj ac	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\delta a b}\,G_{\beta \delta b}\,\overline{\mathcal{W}}_{\alpha \gamma}
+lambda2_four_fields_dbi:190	2	4	DBI	true	128	0	DG G G Gwb	abci bij adj cd	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta a b}\,G_{\alpha \delta b}\,\overline{\mathcal{W}}_{\gamma \delta}
+lambda2_four_fields_dbi:191	2	4	DBI	true	-64	0	DG G G Gwb	abci dei bde ac	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\delta \epsilon a}\,G_{\beta \delta \epsilon}\,\overline{\mathcal{W}}_{\alpha \gamma}
+lambda2_four_fields_dbi:192	2	4	DBI	true	64	0	DG G G Gwb	abci dei bcd ae	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\delta \epsilon a}\,G_{\beta \gamma \delta}\,\overline{\mathcal{W}}_{\alpha \epsilon}
+lambda2_four_fields_dbi:193	2	4	DBI	true	128	0	DG G G Gwb	abci bdi ade ce	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \delta a}\,G_{\alpha \delta \epsilon}\,\overline{\mathcal{W}}_{\gamma \epsilon}
+lambda2_four_fields_dbi:194	2	4	DBI	true	128	0	DG G G Gwb	abci bdi ace de	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \delta a}\,G_{\alpha \gamma \epsilon}\,\overline{\mathcal{W}}_{\delta \epsilon}
+lambda2_four_fields_dbi:195	2	4	DBI	true	-32	0	DG G G Gwb	abci bci ade de	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \gamma a}\,G_{\alpha \delta \epsilon}\,\overline{\mathcal{W}}_{\delta \epsilon}
+lambda2_four_fields_dbi:196	2	4	DBI	true	-32	0	DG G Gb Gw	iajk ijk abc bc	\mathcal D_{a}G_{\alpha b c}\,G_{a b c}\,\overline{G}_{\alpha \beta \gamma}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:197	2	4	DBI	true	-256	0	DG G Gb Gw	iajk bcj bik ac	\mathcal D_{a}G_{\alpha b c}\,G_{\beta \gamma b}\,\overline{G}_{\beta a c}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:198	2	4	DBI	true	128	0	DG G Gb Gw	iajk bci bjk ac	\mathcal D_{a}G_{\alpha b c}\,G_{\beta \gamma a}\,\overline{G}_{\beta b c}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:199	2	4	DBI	true	64	0	DG G Gb Gw	iajk bcj aik bc	\mathcal D_{a}G_{\alpha b c}\,G_{\beta \gamma b}\,\overline{G}_{\alpha a c}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:200	2	4	DBI	true	-32	0	DG G Gb Gw	iajk bci ajk bc	\mathcal D_{a}G_{\alpha b c}\,G_{\beta \gamma a}\,\overline{G}_{\alpha b c}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:201	2	4	DBI	true	-32	0	DG G Gb Gw	iabc ijk ajk bc	\mathcal D_{a}G_{\alpha \beta \gamma}\,G_{a b c}\,\overline{G}_{\alpha b c}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:202	2	4	DBI	true	64	0	DG G Gb Gw	abci ijk bjk ac	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{a b c}\,\overline{G}_{\beta b c}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:203	2	4	DBI	true	-256	0	DG G Gb Gw	abci bdj dij ac	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \delta b}\,\overline{G}_{\delta a b}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:204	2	4	DBI	true	256	0	DG G Gb Gw	abci bdj cij ad	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \delta b}\,\overline{G}_{\gamma a b}\,\mathcal{W}_{\alpha \delta}
+lambda2_four_fields_dbi:205	2	4	DBI	true	-128	0	DG G Gb Gw	abci bdj aij cd	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \delta b}\,\overline{G}_{\alpha a b}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:206	2	4	DBI	true	64	0	DG G Gb Gw	abci dei bde ac	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\delta \epsilon a}\,\overline{G}_{\beta \delta \epsilon}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:207	2	4	DBI	true	-64	0	DG G Gb Gw	abci dei bcd ae	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\delta \epsilon a}\,\overline{G}_{\beta \gamma \delta}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:208	2	4	DBI	true	-128	0	DG G Gb Gw	abci bdi ade ce	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \delta a}\,\overline{G}_{\alpha \delta \epsilon}\,\mathcal{W}_{\gamma \epsilon}
+lambda2_four_fields_dbi:209	2	4	DBI	true	-128	0	DG G Gb Gw	abci bdi ace de	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \delta a}\,\overline{G}_{\alpha \gamma \epsilon}\,\mathcal{W}_{\delta \epsilon}
+lambda2_four_fields_dbi:210	2	4	DBI	true	96	0	DG G Gb Gw	abci bci ade de	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \gamma a}\,\overline{G}_{\alpha \delta \epsilon}\,\mathcal{W}_{\delta \epsilon}
+lambda2_four_fields_dbi:211	2	4	DBI	true	64	0	DG G Gb Gw	abci bde dei ac	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \delta \epsilon}\,\overline{G}_{\delta \epsilon a}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:212	2	4	DBI	true	-256	0	DG G Gb Gw	abci bde cdi ae	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \delta \epsilon}\,\overline{G}_{\gamma \delta a}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:213	2	4	DBI	true	64	0	DG G Gb Gw	abci bcd dei ae	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \gamma \delta}\,\overline{G}_{\delta \epsilon a}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:214	2	4	DBI	true	-128	0	DG G Gb Gw	abci bde adi ce	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \delta \epsilon}\,\overline{G}_{\alpha \delta a}\,\mathcal{W}_{\gamma \epsilon}
+lambda2_four_fields_dbi:215	2	4	DBI	true	64	0	DG G Gb Gw	abci bde aci de	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \delta \epsilon}\,\overline{G}_{\alpha \gamma a}\,\mathcal{W}_{\delta \epsilon}
+lambda2_four_fields_dbi:216	2	4	DBI	true	64	0	DG G Gb Gw	abci bcd aei de	\mathcal D_{\alpha}G_{\beta \gamma a}\,G_{\beta \gamma \delta}\,\overline{G}_{\alpha \epsilon a}\,\mathcal{W}_{\delta \epsilon}
+lambda2_four_fields_dbi:217	2	4	DBI	true	256	0	DG G Gb Gw	abcd bei cei ad	\mathcal D_{\alpha}G_{\beta \gamma \delta}\,G_{\beta \epsilon a}\,\overline{G}_{\gamma \epsilon a}\,\mathcal{W}_{\alpha \delta}
+lambda2_four_fields_dbi:218	2	4	DBI	true	64	0	DG G Gb Gw	abcd bei cdi ae	\mathcal D_{\alpha}G_{\beta \gamma \delta}\,G_{\beta \epsilon a}\,\overline{G}_{\gamma \delta a}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:219	2	4	DBI	true	64	0	DG G Gb Gw	abcd bci dei ae	\mathcal D_{\alpha}G_{\beta \gamma \delta}\,G_{\beta \gamma a}\,\overline{G}_{\delta \epsilon a}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:220	2	4	DBI	true	64	0	DG G Gb Gw	abcd bci aei de	\mathcal D_{\alpha}G_{\beta \gamma \delta}\,G_{\beta \gamma a}\,\overline{G}_{\alpha \epsilon a}\,\mathcal{W}_{\delta \epsilon}
+lambda2_four_fields_dbi:221	2	4	DBI	true	512	0	DG Gw P Pb	abcd bc d a	\mathcal D_{\alpha}G_{\beta \gamma \delta}\,\mathcal{W}_{\beta \gamma}\,\mathcal{P}_{\delta}\,\overline{\mathcal{P}}_{\alpha}
+lambda2_four_fields_dbi:222	2	4	DBI	true	0	128	DGb F5 Gw P	iajk bcijk bc a	\mathcal D_{a}\overline{G}_{\alpha b c}\,F^{(5)}_{\beta \gamma a b c}\,\mathcal{W}_{\beta \gamma}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:223	2	4	DBI	true	0	-256	DGb F5 Gw P	iabj acdij cd b	\mathcal D_{a}\overline{G}_{\alpha \beta b}\,F^{(5)}_{\alpha \gamma \delta a b}\,\mathcal{W}_{\gamma \delta}\,\mathcal{P}_{\beta}
+lambda2_four_fields_dbi:224	2	4	DBI	true	0	-512	DGb F5 Gw P	iabj acdij bc d	\mathcal D_{a}\overline{G}_{\alpha \beta b}\,F^{(5)}_{\alpha \gamma \delta a b}\,\mathcal{W}_{\beta \gamma}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:225	2	4	DBI	true	0	-256	DGb F5 Gw P	iabj abcij cd d	\mathcal D_{a}\overline{G}_{\alpha \beta b}\,F^{(5)}_{\alpha \beta \gamma a b}\,\mathcal{W}_{\gamma \delta}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:226	2	4	DBI	true	0	-256	DGb F5 Gw P	iabc abdei de c	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,F^{(5)}_{\alpha \beta \delta \epsilon a}\,\mathcal{W}_{\delta \epsilon}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:227	2	4	DBI	true	0	128	DGb F5 Gw P	abij bcdij cd a	\mathcal D_{\alpha}\overline{G}_{\beta a b}\,F^{(5)}_{\beta \gamma \delta a b}\,\mathcal{W}_{\gamma \delta}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:228	2	4	DBI	true	0	512	DGb F5 Gw P	abij bcdij ac d	\mathcal D_{\alpha}\overline{G}_{\beta a b}\,F^{(5)}_{\beta \gamma \delta a b}\,\mathcal{W}_{\alpha \gamma}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:229	2	4	DBI	true	0	128	DGb F5 Gw P	abci bcdei de a	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,F^{(5)}_{\beta \gamma \delta \epsilon a}\,\mathcal{W}_{\delta \epsilon}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:230	2	4	DBI	true	-32	0	DGb G G Gw	iajk ijk abc bc	\mathcal D_{a}\overline{G}_{\alpha b c}\,G_{a b c}\,G_{\alpha \beta \gamma}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:231	2	4	DBI	true	32	0	DGb G G Gw	iabj jkl ikl ab	\mathcal D_{a}\overline{G}_{\alpha \beta b}\,G_{b c d}\,G_{a c d}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:232	2	4	DBI	true	128	0	DGb G G Gw	iabj ijk ack bc	\mathcal D_{a}\overline{G}_{\alpha \beta b}\,G_{a b c}\,G_{\alpha \gamma c}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:233	2	4	DBI	true	-32	0	DGb G G Gw	iabj cdj cdi ab	\mathcal D_{a}\overline{G}_{\alpha \beta b}\,G_{\gamma \delta b}\,G_{\gamma \delta a}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:234	2	4	DBI	true	-128	0	DGb G G Gw	iabj cdj aci bd	\mathcal D_{a}\overline{G}_{\alpha \beta b}\,G_{\gamma \delta b}\,G_{\alpha \gamma a}\,\mathcal{W}_{\beta \delta}
+lambda2_four_fields_dbi:235	2	4	DBI	true	128	0	DGb G G Gw	iabj cdi acj bd	\mathcal D_{a}\overline{G}_{\alpha \beta b}\,G_{\gamma \delta a}\,G_{\alpha \gamma b}\,\mathcal{W}_{\beta \delta}
+lambda2_four_fields_dbi:236	2	4	DBI	true	32	0	DGb G G Gw	iabj cdj abi cd	\mathcal D_{a}\overline{G}_{\alpha \beta b}\,G_{\gamma \delta b}\,G_{\alpha \beta a}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:237	2	4	DBI	true	32	0	DGb G G Gw	iabj cdi abj cd	\mathcal D_{a}\overline{G}_{\alpha \beta b}\,G_{\gamma \delta a}\,G_{\alpha \beta b}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:238	2	4	DBI	true	-128	0	DGb G G Gw	iabj acj bdi cd	\mathcal D_{a}\overline{G}_{\alpha \beta b}\,G_{\alpha \gamma b}\,G_{\beta \delta a}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:239	2	4	DBI	true	-32	0	DGb G G Gw	iabc dei ade bc	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,G_{\delta \epsilon a}\,G_{\alpha \delta \epsilon}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:240	2	4	DBI	true	64	0	DGb G G Gw	iabc dei abd ce	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,G_{\delta \epsilon a}\,G_{\alpha \beta \delta}\,\mathcal{W}_{\gamma \epsilon}
+lambda2_four_fields_dbi:241	2	4	DBI	true	-128	0	DGb G G Gw	iabc adi bde ce	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,G_{\alpha \delta a}\,G_{\beta \delta \epsilon}\,\mathcal{W}_{\gamma \epsilon}
+lambda2_four_fields_dbi:242	2	4	DBI	true	-128	0	DGb G G Gw	abci bdi ade ce	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,G_{\beta \delta a}\,G_{\alpha \delta \epsilon}\,\mathcal{W}_{\gamma \epsilon}
+lambda2_four_fields_dbi:243	2	4	DBI	true	-256	0	DGb G G Gw	abci bdi ace de	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,G_{\beta \delta a}\,G_{\alpha \gamma \epsilon}\,\mathcal{W}_{\delta \epsilon}
+lambda2_four_fields_dbi:244	2	4	DBI	true	32	0	DGb G G Gw	abci bci ade de	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,G_{\beta \gamma a}\,G_{\alpha \delta \epsilon}\,\mathcal{W}_{\delta \epsilon}
+lambda2_four_fields_dbi:245	2	4	DBI	true	1024	0	DGb Gwb P P	iabc ab i c	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,\overline{\mathcal{W}}_{\alpha \beta}\,\mathcal{P}_{a}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:246	2	4	DBI	true	-512	0	DGb Gwb P P	abci bc i a	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{P}_{a}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:247	2	4	DBI	true	512	0	DGb Gwb P P	abcd bc d a	\mathcal D_{\alpha}\overline{G}_{\beta \gamma \delta}\,\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{P}_{\delta}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:248	2	4	DBI	true	0	-128/3	DGw F5 Gb P	abc bcijk ijk a	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,F^{(5)}_{\beta \gamma a b c}\,\overline{G}_{a b c}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:249	2	4	DBI	true	0	128	DGw F5 Gb P	abc bcdij dij a	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,F^{(5)}_{\beta \gamma \delta a b}\,\overline{G}_{\delta a b}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:250	2	4	DBI	true	0	128	DGw F5 Gb P	abc bcdij aij d	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,F^{(5)}_{\beta \gamma \delta a b}\,\overline{G}_{\alpha a b}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:251	2	4	DBI	true	0	-128	DGw F5 Gb P	abc bcdei dei a	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,F^{(5)}_{\beta \gamma \delta \epsilon a}\,\overline{G}_{\delta \epsilon a}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:252	2	4	DBI	true	-32	0	DGw G G Gb	abc ijk bci ajk	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,G_{a b c}\,G_{\beta \gamma a}\,\overline{G}_{\alpha b c}
+lambda2_four_fields_dbi:253	2	4	DBI	true	-64	0	DGw G G Gb	abc bdi cdj aij	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,G_{\beta \delta a}\,G_{\gamma \delta b}\,\overline{G}_{\alpha a b}
+lambda2_four_fields_dbi:254	2	4	DBI	true	-128	0	DGw G G Gb	abc dei bdi ace	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,G_{\delta \epsilon a}\,G_{\beta \delta a}\,\overline{G}_{\alpha \gamma \epsilon}
+lambda2_four_fields_dbi:255	2	4	DBI	true	64	0	DGw G G Gb	abc dei bde aci	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,G_{\delta \epsilon a}\,G_{\beta \delta \epsilon}\,\overline{G}_{\alpha \gamma a}
+lambda2_four_fields_dbi:256	2	4	DBI	true	-512	0	DGw G P Pb	abc bci a i	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,G_{\beta \gamma a}\,\mathcal{P}_{\alpha}\,\overline{\mathcal{P}}_{a}
+lambda2_four_fields_dbi:257	2	4	DBI	true	1024	0	DGw G P Pb	abc bcd d a	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,G_{\beta \gamma \delta}\,\mathcal{P}_{\delta}\,\overline{\mathcal{P}}_{\alpha}
+lambda2_four_fields_dbi:258	2	4	DBI	true	2048	0	DGw G P Pb	abc bcd a d	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,G_{\beta \gamma \delta}\,\mathcal{P}_{\alpha}\,\overline{\mathcal{P}}_{\delta}
+lambda2_four_fields_dbi:259	2	4	DBI	true	0	-128	DGwb F5 G P	abc bcdij dij a	\widehat{\mathcal D}_{\alpha}\overline{\mathcal{W}}_{\beta \gamma}\,F^{(5)}_{\beta \gamma \delta a b}\,G_{\delta a b}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:260	2	4	DBI	true	0	128	DGwb F5 G P	abc bcdij aij d	\widehat{\mathcal D}_{\alpha}\overline{\mathcal{W}}_{\beta \gamma}\,F^{(5)}_{\beta \gamma \delta a b}\,G_{\alpha a b}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:261	2	4	DBI	true	0	256	DGwb F5 G P	abc bcdij adi j	\widehat{\mathcal D}_{\alpha}\overline{\mathcal{W}}_{\beta \gamma}\,F^{(5)}_{\beta \gamma \delta a b}\,G_{\alpha \delta a}\,\mathcal{P}_{b}
+lambda2_four_fields_dbi:262	2	4	DBI	true	-64	0	DGwb G G G	abc ijk bij ack	\widehat{\mathcal D}_{\alpha}\overline{\mathcal{W}}_{\beta \gamma}\,G_{a b c}\,G_{\beta a b}\,G_{\alpha \gamma c}
+lambda2_four_fields_dbi:263	2	4	DBI	true	128	0	DGwb G G G	abc bij cdi adj	\widehat{\mathcal D}_{\alpha}\overline{\mathcal{W}}_{\beta \gamma}\,G_{\beta a b}\,G_{\gamma \delta a}\,G_{\alpha \delta b}
+lambda2_four_fields_dbi:264	2	4	DBI	true	128	0	DGwb G G G	abc dei bdi ace	\widehat{\mathcal D}_{\alpha}\overline{\mathcal{W}}_{\beta \gamma}\,G_{\delta \epsilon a}\,G_{\beta \delta a}\,G_{\alpha \gamma \epsilon}
+lambda2_four_fields_dbi:265	2	4	DBI	true	0	-128	DP F5 G Gwb	ai abcjk ijk bc	\mathcal D_{\alpha}\mathcal{P}_{a}\,F^{(5)}_{\alpha \beta \gamma b c}\,G_{a b c}\,\overline{\mathcal{W}}_{\beta \gamma}
+lambda2_four_fields_dbi:266	2	4	DBI	true	0	512	DP F5 G Gwb	ai abcij bdj cd	\mathcal D_{\alpha}\mathcal{P}_{a}\,F^{(5)}_{\alpha \beta \gamma a b}\,G_{\beta \delta b}\,\overline{\mathcal{W}}_{\gamma \delta}
+lambda2_four_fields_dbi:267	2	4	DBI	true	0	-128	DP F5 G Gwb	ab acdij bij cd	\mathcal D_{\alpha}\mathcal{P}_{\beta}\,F^{(5)}_{\alpha \gamma \delta a b}\,G_{\beta a b}\,\overline{\mathcal{W}}_{\gamma \delta}
+lambda2_four_fields_dbi:268	2	4	DBI	true	0	128	DP F5 Gb Gw	ab acdij bij cd	\mathcal D_{\alpha}\mathcal{P}_{\beta}\,F^{(5)}_{\alpha \gamma \delta a b}\,\overline{G}_{\beta a b}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:269	2	4	DBI	true	768	0	DP G Gw Pb	ab acd cd b	\mathcal D_{\alpha}\mathcal{P}_{\beta}\,G_{\alpha \gamma \delta}\,\mathcal{W}_{\gamma \delta}\,\overline{\mathcal{P}}_{\beta}
+lambda2_four_fields_dbi:270	2	4	DBI	true	512	0	DPb G Gw P	ai bci bc a	\mathcal D_{\alpha}\overline{\mathcal{P}}_{a}\,G_{\beta \gamma a}\,\mathcal{W}_{\beta \gamma}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:271	2	4	DBI	true	2048	0	DPb G Gw P	ai abi bc c	\mathcal D_{\alpha}\overline{\mathcal{P}}_{a}\,G_{\alpha \beta a}\,\mathcal{W}_{\beta \gamma}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:272	2	4	DBI	true	1536	0	DPb G Gw P	ab acd cd b	\mathcal D_{\alpha}\overline{\mathcal{P}}_{\beta}\,G_{\alpha \gamma \delta}\,\mathcal{W}_{\gamma \delta}\,\mathcal{P}_{\beta}
+lambda2_four_fields_dbi:273	2	4	DBI	false	0	1024	F5 Om Om P	abcij iad jbd c	F^{(5)}_{\alpha \beta \gamma a b}\,\Omega_{a \alpha \delta}\,\Omega_{b \beta \delta}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:274	2	4	DBI	false	-128	0	G G Om Om	ijk ijl lab kab	G_{a b c}\,G_{a b d}\,\Omega_{d \alpha \beta}\,\Omega_{c \alpha \beta}
+lambda2_four_fields_dbi:275	2	4	DBI	false	64/3	0	G G Om Om	ijk ijk lab lab	G_{a b c}\,G_{a b c}\,\Omega_{d \alpha \beta}\,\Omega_{d \alpha \beta}
+lambda2_four_fields_dbi:276	2	4	DBI	false	-256	0	G G Om Om	ijk abi jac kbc	G_{a b c}\,G_{\alpha \beta a}\,\Omega_{b \alpha \gamma}\,\Omega_{c \beta \gamma}
+lambda2_four_fields_dbi:277	2	4	DBI	false	256	0	G G Om Om	abi cdi jac jbd	G_{\alpha \beta a}\,G_{\gamma \delta a}\,\Omega_{b \alpha \gamma}\,\Omega_{b \beta \delta}
+lambda2_four_fields_dbi:278	2	4	DBI	false	-256	0	G G Om Om	abi acj jcd ibd	G_{\alpha \beta a}\,G_{\alpha \gamma b}\,\Omega_{b \gamma \delta}\,\Omega_{a \beta \delta}
+lambda2_four_fields_dbi:279	2	4	DBI	false	256	0	G G Om Om	abi acj icd jbd	G_{\alpha \beta a}\,G_{\alpha \gamma b}\,\Omega_{a \gamma \delta}\,\Omega_{b \beta \delta}
+lambda2_four_fields_dbi:280	2	4	DBI	false	256	0	G G Om Om	abi aci jcd jbd	G_{\alpha \beta a}\,G_{\alpha \gamma a}\,\Omega_{b \gamma \delta}\,\Omega_{b \beta \delta}
+lambda2_four_fields_dbi:281	2	4	DBI	false	128	0	G G Om Om	abi abj jcd icd	G_{\alpha \beta a}\,G_{\alpha \beta b}\,\Omega_{b \gamma \delta}\,\Omega_{a \gamma \delta}
+lambda2_four_fields_dbi:282	2	4	DBI	false	-64	0	G G Om Om	abi abi jcd jcd	G_{\alpha \beta a}\,G_{\alpha \beta a}\,\Omega_{b \gamma \delta}\,\Omega_{b \gamma \delta}
+lambda2_four_fields_dbi:283	2	4	DBI	true	512	0	G Gw Om R	ijk ab iac jkbc	G_{a b c}\,\mathcal{W}_{\alpha \beta}\,\Omega_{a \alpha \gamma}\,R_{b c \beta \gamma}
+lambda2_four_fields_dbi:284	2	4	DBI	true	-1024	0	G Gw Om R	abi cd jac ijbd	G_{\alpha \beta a}\,\mathcal{W}_{\gamma \delta}\,\Omega_{b \alpha \gamma}\,R_{a b \beta \delta}
+lambda2_four_fields_dbi:285	2	4	DBI	true	-1024	0	G Gw Om R	abi ac jcd ijbd	G_{\alpha \beta a}\,\mathcal{W}_{\alpha \gamma}\,\Omega_{b \gamma \delta}\,R_{a b \beta \delta}
+lambda2_four_fields_dbi:286	2	4	DBI	true	-512	0	G Gw Om R	abi cd ice deab	G_{\alpha \beta a}\,\mathcal{W}_{\gamma \delta}\,\Omega_{a \gamma \epsilon}\,R_{\delta \epsilon \alpha \beta}
+lambda2_four_fields_dbi:287	2	4	DBI	true	1024	0	G Gw Om R	abi cd iae cebd	G_{\alpha \beta a}\,\mathcal{W}_{\gamma \delta}\,\Omega_{a \alpha \epsilon}\,R_{\gamma \epsilon \beta \delta}
+lambda2_four_fields_dbi:288	2	4	DBI	true	1024	0	G Gw Om R	abi ac ide cdbe	G_{\alpha \beta a}\,\mathcal{W}_{\alpha \gamma}\,\Omega_{a \delta \epsilon}\,R_{\gamma \delta \beta \epsilon}
+lambda2_four_fields_dbi:289	2	4	DBI	true	64	0	Gw Gw R R	ab cd ijcd ijab	\mathcal{W}_{\alpha \beta}\,\mathcal{W}_{\gamma \delta}\,R_{a b \gamma \delta}\,R_{a b \alpha \beta}
+lambda2_four_fields_dbi:290	2	4	DBI	true	-128	0	Gw Gw R R	ab cd ijac ijbd	\mathcal{W}_{\alpha \beta}\,\mathcal{W}_{\gamma \delta}\,R_{a b \alpha \gamma}\,R_{a b \beta \delta}
+lambda2_four_fields_dbi:291	2	4	DBI	true	-128	0	Gw Gw R R	ab ac ijcd ijbd	\mathcal{W}_{\alpha \beta}\,\mathcal{W}_{\alpha \gamma}\,R_{a b \gamma \delta}\,R_{a b \beta \delta}
+lambda2_four_fields_dbi:292	2	4	DBI	true	128	0	Gw Gw R R	ab cd efac efbd	\mathcal{W}_{\alpha \beta}\,\mathcal{W}_{\gamma \delta}\,R_{\epsilon \zeta \alpha \gamma}\,R_{\epsilon \zeta \beta \delta}
+lambda2_four_fields_dbi:293	2	4	DBI	true	-256	0	Gw Gw R R	ab cd ceaf dfbe	\mathcal{W}_{\alpha \beta}\,\mathcal{W}_{\gamma \delta}\,R_{\gamma \epsilon \alpha \zeta}\,R_{\delta \zeta \beta \epsilon}
+lambda2_four_fields_dbi:294	2	4	DBI	true	-1024	0	G Gw Om R	abi ac jbc jkik	G_{\alpha \beta a}\,\mathcal{W}_{\alpha \gamma}\,\Omega_{b \beta \gamma}\,R_{b c a c}
+lambda2_four_fields_dbi:295	2	4	DBI	true	-1024	0	G Gw Om R	abi ac ibd djcj	G_{\alpha \beta a}\,\mathcal{W}_{\alpha \gamma}\,\Omega_{a \beta \delta}\,R_{\delta b \gamma b}
+lambda2_four_fields_dbi:296	2	4	DBI	true	512	0	G Gw Om R	abi ab icd cjdj	G_{\alpha \beta a}\,\mathcal{W}_{\alpha \beta}\,\Omega_{a \gamma \delta}\,R_{\gamma b \delta b}
+lambda2_four_fields_dbi:297	2	4	DBI	true	-256	0	Gw Gw R R	ab ac ijik ckbj	\mathcal{W}_{\alpha \beta}\,\mathcal{W}_{\alpha \gamma}\,R_{a b a c}\,R_{\gamma c \beta b}
+lambda2_four_fields_dbi:298	2	4	DBI	true	-256	0	Gw Gw R R	ab cd eici deab	\mathcal{W}_{\alpha \beta}\,\mathcal{W}_{\gamma \delta}\,R_{\epsilon a \gamma a}\,R_{\delta \epsilon \alpha \beta}
+lambda2_four_fields_dbi:299	2	4	DBI	true	0	-256/3	DF5 G Gw Om	iabjkl jkl ac ibc	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,G_{b c d}\,\mathcal{W}_{\alpha \gamma}\,\Omega_{a \beta \gamma}
+lambda2_four_fields_dbi:300	2	4	DBI	true	0	256	DF5 G Gw Om	iabjkl ijk ac lbc	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,G_{a b c}\,\mathcal{W}_{\alpha \gamma}\,\Omega_{d \beta \gamma}
+lambda2_four_fields_dbi:301	2	4	DBI	true	0	-256	DF5 G Gw Om	iabcdj aej bc ide	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,G_{\alpha \epsilon b}\,\mathcal{W}_{\beta \gamma}\,\Omega_{a \delta \epsilon}
+lambda2_four_fields_dbi:302	2	4	DBI	true	0	-256	DF5 G Gw Om	iabcdj aei bc jde	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,G_{\alpha \epsilon a}\,\mathcal{W}_{\beta \gamma}\,\Omega_{b \delta \epsilon}
+lambda2_four_fields_dbi:303	2	4	DBI	true	0	-128	DF5 G Gw Om	abcdij ijk bc kad	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,G_{a b c}\,\mathcal{W}_{\beta \gamma}\,\Omega_{c \alpha \delta}
+lambda2_four_fields_dbi:304	2	4	DBI	true	0	-512	DF5 G Gw Om	abcdij bei ce jad	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,G_{\beta \epsilon a}\,\mathcal{W}_{\gamma \epsilon}\,\Omega_{b \alpha \delta}
+lambda2_four_fields_dbi:305	2	4	DBI	true	0	256	DF5 G Gw Om	abcdij bei cd jae	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,G_{\beta \epsilon a}\,\mathcal{W}_{\gamma \delta}\,\Omega_{b \alpha \epsilon}
+lambda2_four_fields_dbi:306	2	4	DBI	true	0	-512	DF5 G Gw Om	abcdij bei ac jde	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,G_{\beta \epsilon a}\,\mathcal{W}_{\alpha \gamma}\,\Omega_{b \delta \epsilon}
+lambda2_four_fields_dbi:307	2	4	DBI	true	0	256	DF5 G Gw Om	abcdij bci ae jde	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,G_{\beta \gamma a}\,\mathcal{W}_{\alpha \epsilon}\,\Omega_{b \delta \epsilon}
+lambda2_four_fields_dbi:308	2	4	DBI	true	0	-256	DF5 Gw Gw R	iabcdj ae bc ejdi	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,\mathcal{W}_{\alpha \epsilon}\,\mathcal{W}_{\beta \gamma}\,R_{\epsilon b \delta a}
+lambda2_four_fields_dbi:309	2	4	DBI	true	0	-128	DF5 Gw Gw R	abcdij be cd ijae	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,\mathcal{W}_{\beta \epsilon}\,\mathcal{W}_{\gamma \delta}\,R_{a b \alpha \epsilon}
+lambda2_four_fields_dbi:310	2	4	DBI	true	0	128	DF5 Gw Gw R	abcdij be ae ijcd	\nabla_{\alpha}F^{(5)}_{\beta \gamma \delta a b}\,\mathcal{W}_{\beta \epsilon}\,\mathcal{W}_{\alpha \epsilon}\,R_{a b \gamma \delta}
+lambda2_four_fields_dbi:311	2	4	DBI	true	0	-128	DG F5 Gw Om	iajk bcdjk bc iad	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{\beta \gamma \delta b c}\,\mathcal{W}_{\beta \gamma}\,\Omega_{a \alpha \delta}
+lambda2_four_fields_dbi:312	2	4	DBI	true	0	-256	DG F5 Gw Om	iajk bcdij bc kad	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{\beta \gamma \delta a b}\,\mathcal{W}_{\beta \gamma}\,\Omega_{c \alpha \delta}
+lambda2_four_fields_dbi:313	2	4	DBI	true	0	-256	DG F5 Gw Om	iajk abcjk bd icd	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{\alpha \beta \gamma b c}\,\mathcal{W}_{\beta \delta}\,\Omega_{a \gamma \delta}
+lambda2_four_fields_dbi:314	2	4	DBI	true	0	-512	DG F5 Gw Om	iajk abcij bd kcd	\mathcal D_{a}G_{\alpha b c}\,F^{(5)}_{\alpha \beta \gamma a b}\,\mathcal{W}_{\beta \delta}\,\Omega_{c \gamma \delta}
+lambda2_four_fields_dbi:315	2	4	DBI	true	0	-512	DG F5 Gw Om	iabc adeij bd jce	\mathcal D_{a}G_{\alpha \beta \gamma}\,F^{(5)}_{\alpha \delta \epsilon a b}\,\mathcal{W}_{\beta \delta}\,\Omega_{b \gamma \epsilon}
+lambda2_four_fields_dbi:316	2	4	DBI	true	0	256	DG F5 Gw Om	abci bdeij de jac	\mathcal D_{\alpha}G_{\beta \gamma a}\,F^{(5)}_{\beta \delta \epsilon a b}\,\mathcal{W}_{\delta \epsilon}\,\Omega_{b \alpha \gamma}
+lambda2_four_fields_dbi:317	2	4	DBI	true	0	512	DG F5 Gw Om	abci bdeij cd jae	\mathcal D_{\alpha}G_{\beta \gamma a}\,F^{(5)}_{\beta \delta \epsilon a b}\,\mathcal{W}_{\gamma \delta}\,\Omega_{b \alpha \epsilon}
+lambda2_four_fields_dbi:318	2	4	DBI	true	0	256	DG F5 Gw Om	abci bcdij de jae	\mathcal D_{\alpha}G_{\beta \gamma a}\,F^{(5)}_{\beta \gamma \delta a b}\,\mathcal{W}_{\delta \epsilon}\,\Omega_{b \alpha \epsilon}
+lambda2_four_fields_dbi:319	2	4	DBI	true	0	-512	DG F5 Gw Om	abci bdeij ad jce	\mathcal D_{\alpha}G_{\beta \gamma a}\,F^{(5)}_{\beta \delta \epsilon a b}\,\mathcal{W}_{\alpha \delta}\,\Omega_{b \gamma \epsilon}
+lambda2_four_fields_dbi:320	2	4	DBI	true	2048	0	DGb Gw Om P	iabc ad ibd c	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,\mathcal{W}_{\alpha \delta}\,\Omega_{a \beta \delta}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:321	2	4	DBI	true	512	0	DGb Gw Om P	iabc ab icd d	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,\mathcal{W}_{\alpha \beta}\,\Omega_{a \gamma \delta}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:322	2	4	DBI	true	-1024	0	DGb Gw Om P	abci bd icd a	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,\mathcal{W}_{\beta \delta}\,\Omega_{a \gamma \delta}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:323	2	4	DBI	true	1024	0	DGb Gw Om P	abci bd iac d	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,\mathcal{W}_{\beta \delta}\,\Omega_{a \alpha \gamma}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:324	2	4	DBI	true	-512	0	DGb Gw Om P	abci bc iad d	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,\mathcal{W}_{\beta \gamma}\,\Omega_{a \alpha \delta}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:325	2	4	DBI	true	0	-512	DGw F5 G Om	abc bdeij adi jce	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,F^{(5)}_{\beta \delta \epsilon a b}\,G_{\alpha \delta a}\,\Omega_{b \gamma \epsilon}
+lambda2_four_fields_dbi:326	2	4	DBI	true	1024	0	DGw Gb Om P	abc bdi icd a	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,\overline{G}_{\beta \delta a}\,\Omega_{a \gamma \delta}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:327	2	4	DBI	true	-1024	0	DGw Gb Om P	abc bdi iad c	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,\overline{G}_{\beta \delta a}\,\Omega_{a \alpha \delta}\,\mathcal{P}_{\gamma}
+lambda2_four_fields_dbi:328	2	4	DBI	true	-1024	0	DGwb G Om P	abc bci iad d	\widehat{\mathcal D}_{\alpha}\overline{\mathcal{W}}_{\beta \gamma}\,G_{\beta \gamma a}\,\Omega_{a \alpha \delta}\,\mathcal{P}_{\delta}
+lambda2_four_fields_dbi:329	2	4	DBI	true	-2048	0	DGwb Gw P R	abc de d beac	\widehat{\mathcal D}_{\alpha}\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{W}_{\delta \epsilon}\,\mathcal{P}_{\delta}\,R_{\beta \epsilon \alpha \gamma}
+lambda2_four_fields_dbi:330	2	4	DBI	true	1024	0	DGwb Gw P R	abc de b deac	\widehat{\mathcal D}_{\alpha}\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{W}_{\delta \epsilon}\,\mathcal{P}_{\beta}\,R_{\delta \epsilon \alpha \gamma}
+lambda2_four_fields_dbi:331	2	4	DBI	true	4/3	0	DF5 DF5 Gw Gw	ijklmn jiklmn ab ab	\nabla_{a}F^{(5)}_{b c d e f}\,\nabla_{b}F^{(5)}_{a c d e f}\,\mathcal{W}_{\alpha \beta}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:332	2	4	DBI	true	-16	0	DF5 DF5 Gw Gw	iabjkl jcdikl cd ab	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,\nabla_{b}F^{(5)}_{\gamma \delta a c d}\,\mathcal{W}_{\gamma \delta}\,\mathcal{W}_{\alpha \beta}
+lambda2_four_fields_dbi:333	2	4	DBI	true	32	0	DF5 DF5 Gw Gw	iabjkl jcdikl ac bd	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,\nabla_{b}F^{(5)}_{\gamma \delta a c d}\,\mathcal{W}_{\alpha \gamma}\,\mathcal{W}_{\beta \delta}
+lambda2_four_fields_dbi:334	2	4	DBI	true	32	0	DF5 DF5 Gw Gw	iabjkl jacikl cd bd	\nabla_{a}F^{(5)}_{\alpha \beta b c d}\,\nabla_{b}F^{(5)}_{\alpha \gamma a c d}\,\mathcal{W}_{\gamma \delta}\,\mathcal{W}_{\beta \delta}
+lambda2_four_fields_dbi:335	2	4	DBI	true	-8	0	DF5 DF5 Gw Gw	iabcdj jabefi ef cd	\nabla_{a}F^{(5)}_{\alpha \beta \gamma \delta b}\,\nabla_{b}F^{(5)}_{\alpha \beta \epsilon \zeta a}\,\mathcal{W}_{\epsilon \zeta}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:336	2	4	DBI	true	128	0	DG DGb Gw Gw	iajk jbik bc ac	\mathcal D_{a}G_{\alpha b c}\,\mathcal D_{b}\overline{G}_{\beta a c}\,\mathcal{W}_{\beta \gamma}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:337	2	4	DBI	true	-64	0	DG DGb Gw Gw	iajk ibjk bc ac	\mathcal D_{a}G_{\alpha b c}\,\mathcal D_{a}\overline{G}_{\beta b c}\,\mathcal{W}_{\beta \gamma}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:338	2	4	DBI	true	-64	0	DG DGb Gw Gw	iabc iade de bc	\mathcal D_{a}G_{\alpha \beta \gamma}\,\mathcal D_{a}\overline{G}_{\alpha \delta \epsilon}\,\mathcal{W}_{\delta \epsilon}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:339	2	4	DBI	true	-64	0	DG DGb Gw Gw	iabc daei de bc	\mathcal D_{a}G_{\alpha \beta \gamma}\,\mathcal D_{\delta}\overline{G}_{\alpha \epsilon a}\,\mathcal{W}_{\delta \epsilon}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:340	2	4	DBI	true	-128	0	DG DGb Gw Gw	iabc daei be cd	\mathcal D_{a}G_{\alpha \beta \gamma}\,\mathcal D_{\delta}\overline{G}_{\alpha \epsilon a}\,\mathcal{W}_{\beta \epsilon}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:341	2	4	DBI	true	64	0	DG DGb Gw Gw	abci ibde de ac	\mathcal D_{\alpha}G_{\beta \gamma a}\,\mathcal D_{a}\overline{G}_{\beta \delta \epsilon}\,\mathcal{W}_{\delta \epsilon}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:342	2	4	DBI	true	128	0	DG DGb Gw Gw	abci ibde cd ae	\mathcal D_{\alpha}G_{\beta \gamma a}\,\mathcal D_{a}\overline{G}_{\beta \delta \epsilon}\,\mathcal{W}_{\gamma \delta}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:343	2	4	DBI	true	-128	0	DG DGb Gw Gw	abci dbei de ac	\mathcal D_{\alpha}G_{\beta \gamma a}\,\mathcal D_{\delta}\overline{G}_{\beta \epsilon a}\,\mathcal{W}_{\delta \epsilon}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:344	2	4	DBI	true	384	0	DG DGb Gw Gw	abci dbei ce ad	\mathcal D_{\alpha}G_{\beta \gamma a}\,\mathcal D_{\delta}\overline{G}_{\beta \epsilon a}\,\mathcal{W}_{\gamma \epsilon}\,\mathcal{W}_{\alpha \delta}
+lambda2_four_fields_dbi:345	2	4	DBI	true	-128	0	DG DGb Gw Gw	abci dbei cd ae	\mathcal D_{\alpha}G_{\beta \gamma a}\,\mathcal D_{\delta}\overline{G}_{\beta \epsilon a}\,\mathcal{W}_{\gamma \delta}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:346	2	4	DBI	true	64	0	DG DGb Gw Gw	abci dbci de ae	\mathcal D_{\alpha}G_{\beta \gamma a}\,\mathcal D_{\delta}\overline{G}_{\beta \gamma a}\,\mathcal{W}_{\delta \epsilon}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:347	2	4	DBI	true	64	0	DG DGw Gb Gw	iabc dae dei bc	\mathcal D_{a}G_{\alpha \beta \gamma}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\alpha \epsilon}\,\overline{G}_{\delta \epsilon a}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:348	2	4	DBI	true	-128	0	DG DGw Gb Gw	iabc dae bdi ce	\mathcal D_{a}G_{\alpha \beta \gamma}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\alpha \epsilon}\,\overline{G}_{\beta \delta a}\,\mathcal{W}_{\gamma \epsilon}
+lambda2_four_fields_dbi:349	2	4	DBI	true	-128	0	DG DGw Gb Gw	abci dbe dei ac	\mathcal D_{\alpha}G_{\beta \gamma a}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\beta \epsilon}\,\overline{G}_{\delta \epsilon a}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:350	2	4	DBI	true	-64	0	DG DGw Gb Gw	abci dbc dei ae	\mathcal D_{\alpha}G_{\beta \gamma a}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\beta \gamma}\,\overline{G}_{\delta \epsilon a}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:351	2	4	DBI	true	-128	0	DG DGw Gb Gw	abci dbe aei cd	\mathcal D_{\alpha}G_{\beta \gamma a}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\beta \epsilon}\,\overline{G}_{\alpha \epsilon a}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:352	2	4	DBI	true	256	0	DG DGwb G Gw	abci dbe dei ac	\mathcal D_{\alpha}G_{\beta \gamma a}\,\widehat{\mathcal D}_{\delta}\overline{\mathcal{W}}_{\beta \epsilon}\,G_{\delta \epsilon a}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:353	2	4	DBI	true	128	0	DG DGwb G Gw	abci dbc dei ae	\mathcal D_{\alpha}G_{\beta \gamma a}\,\widehat{\mathcal D}_{\delta}\overline{\mathcal{W}}_{\beta \gamma}\,G_{\delta \epsilon a}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:354	2	4	DBI	true	-64	0	DGb DGw G Gw	iajk bac ijk bc	\mathcal D_{a}\overline{G}_{\alpha b c}\,\widehat{\mathcal D}_{\beta}\mathcal{W}_{\alpha \gamma}\,G_{a b c}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:355	2	4	DBI	true	128	0	DGb DGw G Gw	iabc dae dei bc	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\alpha \epsilon}\,G_{\delta \epsilon a}\,\mathcal{W}_{\beta \gamma}
+lambda2_four_fields_dbi:356	2	4	DBI	true	128	0	DGb DGw G Gw	iabc dae bei cd	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\alpha \epsilon}\,G_{\beta \epsilon a}\,\mathcal{W}_{\gamma \delta}
+lambda2_four_fields_dbi:357	2	4	DBI	true	-128	0	DGb DGw G Gw	iabc dae bdi ce	\mathcal D_{a}\overline{G}_{\alpha \beta \gamma}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\alpha \epsilon}\,G_{\beta \delta a}\,\mathcal{W}_{\gamma \epsilon}
+lambda2_four_fields_dbi:358	2	4	DBI	true	-384	0	DGb DGw G Gw	abci dbe dei ac	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\beta \epsilon}\,G_{\delta \epsilon a}\,\mathcal{W}_{\alpha \gamma}
+lambda2_four_fields_dbi:359	2	4	DBI	true	-384	0	DGb DGw G Gw	abci dbe cdi ae	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\beta \epsilon}\,G_{\gamma \delta a}\,\mathcal{W}_{\alpha \epsilon}
+lambda2_four_fields_dbi:360	2	4	DBI	true	128	0	DGb DGw G Gw	abci dbe adi ce	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\beta \epsilon}\,G_{\alpha \delta a}\,\mathcal{W}_{\gamma \epsilon}
+lambda2_four_fields_dbi:361	2	4	DBI	true	128	0	DGb DGw G Gw	abci bad dei ce	\mathcal D_{\alpha}\overline{G}_{\beta \gamma a}\,\widehat{\mathcal D}_{\beta}\mathcal{W}_{\alpha \delta}\,G_{\delta \epsilon a}\,\mathcal{W}_{\gamma \epsilon}
+lambda2_four_fields_dbi:362	2	4	DBI	true	-1024	0	DGw DGw P Pb	abc dbc d a	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,\widehat{\mathcal D}_{\delta}\mathcal{W}_{\beta \gamma}\,\mathcal{P}_{\delta}\,\overline{\mathcal{P}}_{\alpha}
+lambda2_four_fields_dbi:363	2	4	DBI	true	-3072	0	DGw DGw P Pb	abc bad d c	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,\widehat{\mathcal D}_{\beta}\mathcal{W}_{\alpha \delta}\,\mathcal{P}_{\delta}\,\overline{\mathcal{P}}_{\gamma}
+lambda2_four_fields_dbi:364	2	4	DBI	true	-1024	0	DGw DP Gw Pb	abc bd cd a	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,\mathcal D_{\beta}\mathcal{P}_{\delta}\,\mathcal{W}_{\gamma \delta}\,\overline{\mathcal{P}}_{\alpha}
+lambda2_four_fields_dbi:365	2	4	DBI	true	-1536	0	DGw DP Gw Pb	abc bd ac d	\widehat{\mathcal D}_{\alpha}\mathcal{W}_{\beta \gamma}\,\mathcal D_{\beta}\mathcal{P}_{\delta}\,\mathcal{W}_{\alpha \gamma}\,\overline{\mathcal{P}}_{\delta}
+lambda2_four_fields_dbi:366	2	4	DBI	true	512	0	DGwb DGwb P P	abc dbc d a	\widehat{\mathcal D}_{\alpha}\overline{\mathcal{W}}_{\beta \gamma}\,\widehat{\mathcal D}_{\delta}\overline{\mathcal{W}}_{\beta \gamma}\,\mathcal{P}_{\delta}\,\mathcal{P}_{\alpha}
+lambda2_four_fields_dbi:367	2	4	DBI	true	512	0	DP DPb Gw Gw	ab ac cd bd	\mathcal D_{\alpha}\mathcal{P}_{\beta}\,\mathcal D_{\alpha}\overline{\mathcal{P}}_{\gamma}\,\mathcal{W}_{\gamma \delta}\,\mathcal{W}_{\beta \delta}
+lambda2_four_fields_dbi:368	2	4	DBI	false	64/3	0	G G Om Om epsT epsN	ijk abl mcd nce abde ijklmn	G_{a b c}\,G_{\alpha \beta d}\,\Omega_{e \gamma \delta}\,\Omega_{f \gamma \epsilon}\,(\varepsilon_T)_{\alpha \beta \delta \epsilon}\,(\varepsilon_N)_{a b c d e f}
